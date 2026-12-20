@@ -64,3 +64,7 @@ and costs money. `PROTOTYPE.md` has the commands and the spend guard.
   planning repository that this prototype was built in, and they are not here.
 - The held-out set is in `data/heldout/v1`. The run on it was made once, and
   its cases were not read during development.
+
+## Licence
+
+[MIT](LICENSE).
