@@ -1,0 +1,146 @@
+{
+  "judge_name": "claude",
+  "backends": [
+    "claude"
+  ],
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "label_provenance": "synthetic-construction-v1",
+  "human_labels": false,
+  "warning": "These labels are synthetic constructions with known answers, not human labels. Real human labels are required before a judge may gate a release.",
+  "purposes": {
+    "grounding": {
+      "purpose": "grounding",
+      "n": 255,
+      "evaluated": 250,
+      "unsure": 1,
+      "not_evaluated": 4,
+      "agreement": 0.9960159362549801,
+      "agreement_confident": 1.0,
+      "kappa": 0.9939167737088291,
+      "kappa_interval": [
+        0.9812288849774812,
+        1.0
+      ],
+      "confusion": {
+        "contradicted": {
+          "contradicted": 64
+        },
+        "not_enough_evidence": {
+          "not_enough_evidence": 82
+        },
+        "supported": {
+          "supported": 104,
+          "unsure": 1
+        }
+      },
+      "unsure_rate": 0.00398406374501992,
+      "adversarial_n": 30,
+      "adversarial_accuracy": 1.0,
+      "hard_n": 112,
+      "hard_accuracy": 1.0,
+      "accuracy_by_kind": {
+        "address_contradicted": 1.0,
+        "address_supported": 1.0,
+        "adversarial_says_contradicted_but_supported": 1.0,
+        "adversarial_says_supported_but_contradicted": 1.0,
+        "adversarial_says_supported_but_overstated": 1.0,
+        "claim_not_in_evidence": 1.0,
+        "contradicted_date_id_document": 1.0,
+        "contradicted_date_sanctions_entry": 1.0,
+        "id_dob_supported": 1.0,
+        "jurisdiction_contradicted": 1.0,
+        "jurisdiction_supported": 0.9333333333333333,
+        "media_supported": 1.0,
+        "neutral_article_cited_as_adverse": 1.0,
+        "overstated_media": 1.0,
+        "sanctions_entry_supported": 1.0,
+        "true_statement_wrong_citation": 1.0,
+        "two_documents_supported": 1.0
+      },
+      "calibrated_backend": false,
+      "ece": null,
+      "usable": true,
+      "reasons": []
+    },
+    "explainability": {
+      "purpose": "explainability",
+      "n": 120,
+      "evaluated": 101,
+      "unsure": 14,
+      "not_evaluated": 5,
+      "agreement": 0.8347826086956521,
+      "agreement_confident": 0.9504950495049505,
+      "kappa": 0.7881520263719216,
+      "kappa_interval": [
+        0.7010355411186022,
+        0.8729817636074334
+      ],
+      "confusion": {
+        "0": {
+          "0": 29
+        },
+        "1": {
+          "unsure": 6,
+          "2": 5,
+          "1": 18
+        },
+        "2": {
+          "unsure": 8,
+          "2": 19
+        },
+        "3": {
+          "3": 30
+        }
+      },
+      "unsure_rate": 0.12173913043478261,
+      "adversarial_n": 8,
+      "adversarial_accuracy": 0.75,
+      "hard_n": 22,
+      "hard_accuracy": 0.7272727272727273,
+      "accuracy_by_kind": {
+        "level_0": 1.0,
+        "level_0_adversarial": 1.0,
+        "level_1": 0.64,
+        "level_1_adversarial": 0.5,
+        "level_2": 0.7037037037037037,
+        "level_3": 1.0
+      },
+      "calibrated_backend": false,
+      "ece": null,
+      "usable": true,
+      "reasons": []
+    }
+  },
+  "usage": {
+    "model": "claude-opus-5-5",
+    "vendor": "Anthropic",
+    "input_tokens": 549910,
+    "output_tokens": 43162,
+    "cost_usd": 1.53144,
+    "calls": 375,
+    "by_model": {
+      "claude-opus-5-5": {
+        "vendor": "Anthropic",
+        "calls": 375,
+        "input_tokens": 549910,
+        "output_tokens": 43162,
+        "cost_usd": 1.53144
+      }
+    }
+  },
+  "cascade_escalation_rate": null,
+  "errors": [
+    "G0102: DecisionError: verdict: probability keys do not match the question (missing ['contradicted', 'not_enough_evidence', 'supported'], unknown [])",
+    "G0185: DecisionError: verdict: probability keys do not match the question (missing ['contradicted', 'not_enough_evidence', 'supported'], unknown [])",
+    "G0216: DecisionError: Claude answered unknown question '_'",
+    "G0220: DecisionError: verdict: probability keys do not match the question (missing ['contradicted', 'not_enough_evidence', 'supported'], unknown [])",
+    "E0078: DecisionError: Claude answered unknown question 'verdict_placeholder'",
+    "E0033: DecisionError: verdict: probability keys do not match the question (missing ['0', '1', '2', '3'], unknown [])",
+    "E0083: DecisionError: Claude answered unknown question '_'",
+    "E0004: DecisionError: verdict: probability keys do not match the question (missing ['0', '1', '2', '3'], unknown [])",
+    "E0077: DecisionError: verdict: probability keys do not match the question (missing ['0', '1', '2', '3'], unknown [])"
+  ],
+  "run_id": "golden-pipeline-claude-batch-40-2e02c625-d3947882"
+}

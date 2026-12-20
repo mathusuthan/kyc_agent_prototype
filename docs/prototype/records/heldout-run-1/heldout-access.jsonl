@@ -1,0 +1,1 @@
+{"access_number": 1, "at": "2026-12-19T13:57:27.395317+00:00", "budget": 5, "directory": "/Users/mathu/AIProjects/Agentz/.claude/worktrees/prototype-kyc-agent/data/heldout/v1", "git_commit": "ac9703fa24f47f6442e4a3179903f733965b728d", "mode": "batch", "reason": "Release candidate check on the held-out split", "run_id": "heldout-pipeline-claude-batch-all-e08871e0-ab0603a7"}

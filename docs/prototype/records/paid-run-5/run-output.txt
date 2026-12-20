@@ -1,0 +1,47 @@
+ANTHROPIC_API_KEY is set and takes precedence over the SDK's profile / federation auto-discovery; unset ANTHROPIC_API_KEY to use the auto-discovered credential.
+PAID RUN PLAN
+  mode: batch (Message Batches API, half the standard price)
+  models: agent=claude-opus-5-5, agent decision backend=jev, judge=claude (claude-opus-5-5)
+  cases: 832; judge items: 600; calibration items: 0
+  estimated cost: $3.32 (UPPER BOUND: every Jev answer also sent to Claude)
+  expected cost: $3.32 (MEASURED escalation rates; information only, the cap is checked on the upper bound)
+  reuse from runs/golden-pipeline-claude-batch-all-judge-fix: 5350 request(s) reused, 600 new; the costs above price new requests only (without reuse the estimate would be $20.23)
+    agent classifiers (jev)            TypeSafe Jev jev-1.16.0: 0 new calls, $0.0000; 2158 reused, not paid (~$0.1072 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (not billed (Jev bills input only))
+    agent:ADVERSE_MEDIA                Anthropic claude-opus-5-5: 0 new calls, $0.0000; 1526 reused, not paid (~$6.4823 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-judge-fix)
+    agent:DECISION                     Anthropic claude-opus-5-5: 0 new calls, $0.0000; 832 reused, not paid (~$6.2552 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-judge-fix)
+    agent:INTAKE                       Anthropic claude-opus-5-5: 0 new calls, $0.0000; 832 reused, not paid (~$4.0588 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-judge-fix)
+    agent:classifier media_relevance   Anthropic claude-opus-5-5: 0 new calls, $0.0000; 2 reused, not paid (~$0.0101 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-judge-fix)
+      expected $0.0000 (MEASURED: 2 Claude / 206 Jev media_relevance calls = 1.0% escalated, run golden-pipeline-claude-batch-all-judge-fix)
+    judge (claude)                     Anthropic claude-opus-5-5: 600 new calls, $3.3206; 0 reused, not paid (~$0.0000 if asked again)
+      in  ~1,499,048 tokens (estimated: request characters / 1.9)
+      out ~32,255 tokens (MEASURED: 54/call over 600 calls, run golden-pipeline-claude-batch-all-judge-fix)
+  how it was estimated:
+    - Input tokens: characters of each exact request JSON / 1.9 (no tokenizer offline). Requests are rendered by running the real pipeline, judge and calibration offline with stand-in answers (stub model, stub classifiers).
+    - Calls per case come from that offline run: the stand-in model makes one media search; a real model may make up to pipeline.media_max_tool_calls, so tool-loop turns may be higher.
+    - Output tokens per call: MEASURED is the mean a paid run recorded in /Users/mathu/AIProjects/Agentz/.claude/worktrees/prototype-kyc-agent/runs/usage-profile.json for that component, model and, when the profile has it, step (an agent step or classifier purpose; else the component's pooled mean; calibration uses the judge's when it has none of its own); ASSUMED is pipeline.llm.assumed_output_tokens_per_call = 400.
+    - Prices: $4 in / $20 out per million tokens (pipeline.llm), times 0.5 for the Message Batches API.
+    - Jev: $0.042 per million input tokens; a cascade is counted as if every answer also went to Claude (upper bound). The estimate and the cap check use that upper bound.
+    - EXPECTED (agent cascade): each Claude classifier component scaled by the escalation rate MEASURED in run golden-pipeline-claude-batch-all-judge-fix (Claude classifier calls / Jev calls, per purpose, from its batch store; a Jev answer's purpose is read from its question ids). Shown for information only; it is not the cap check.
+    - Re-asks: a Claude classifier or judge reply that is rejected (invalid content or truncated) is asked once more (at most 1 re-ask per item). The stand-in answers are never rejected, so re-asks are not in the estimate; the cap is checked again, on real spend, before the round that sends them.
+    - Reuse (--reuse-from runs/golden-pipeline-claude-batch-all-judge-fix): the agent is run offline on the stored answers of that run wherever a request has the same request id and the same JSON (Jev answers: the same cache key; the cascade rule then decides which questions go to Claude, as in the run). A case's first request without a stored answer is new, and so is every later request of that case (its answers are unknown offline; an upper bound). Reused requests are not priced; judge requests are all counted new here, though the run reuses any that match. The cap is checked on the new requests only.
+  cap: $4.00 (budgets.per_run_max_cost_usd, env AGENTZ_MAX_RUN_COST_USD): within the cap
+  calibration: reused from runs/calibration-claude-v3/calibration.json (made by run calibration-claude-v3); label source: human; labeller Mathusuthan Kannan
+  release-valid: possible (if every case runs, the dataset manifest verifies and the gate passes)
+batch run golden-pipeline-claude-batch-all-rule-change: rerun the same command to resume it
+[batch] agent: every request answered (spent $0.0000 at batch prices)
+[batch] judge: round 3, submitted 300 request(s) as msgbatch_01ReXmLGo8fgqgeVgt4FVNrM (estimate $2.4246)
+[batch] judge: every request answered (spent $1.4526 at batch prices)
+Reused stored answers from runs/golden-pipeline-claude-batch-all-judge-fix (requests identical byte for byte; not paid again): 3492 model answer(s) in this run's store; imported by this invocation: model {'agent': 3192, 'judge-claude': 300}, cached decisions {'agent-jev': 2158}.
+PASS: scorecard at /Users/mathu/AIProjects/Agentz/.claude/worktrees/prototype-kyc-agent/runs/golden-pipeline-claude-batch-all-rule-change/scorecard.md
+exit=0
+Sat Dec 19 19:26:44 IST 2026

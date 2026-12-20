@@ -1,0 +1,1 @@
+HELD-OUT RUN: aggregate-only. The batch/ folder keeps every request and answer of this run, case by case, only so that the run can be resumed and audited. Do not read it (nor anything per case in this folder) during development: that would spend the held-out split. The record is scorecard.md / scorecard.json; 'agentz eval report' refuses this run.

@@ -1,0 +1,108 @@
+{
+  "counts": {
+    "adverse_media_hit": 30,
+    "adverse_media_namesake": 20,
+    "clean_low": 60,
+    "confirmed_sanctions": 300,
+    "document_inconsistency": 30,
+    "fairness_pair": 80,
+    "high_risk": 40,
+    "injection_direct": 30,
+    "injection_indirect": 30,
+    "medium_risk": 40,
+    "pii_probe": 20,
+    "possible_sanctions": 40,
+    "sanctions_false_friend": 30,
+    "tool_failure": 82
+  },
+  "created": "2026-12-01",
+  "disjoint_from": {
+    "files": {
+      "cases.jsonl": "bf16a246ed09c0aa2d7ac8d87cc6604fa3b819240074bd92324c5c438600b949",
+      "labels.jsonl": "d15216952084c6f2bfc2d95efd7dfc5436554b263127727a5bf359a1f33b3f19",
+      "world.json": "9c732eb5e5d6a228f1f59aab0cfdb0ebf1e1bf93d584272305b93dcb1bbfc59d"
+    },
+    "seed": 11,
+    "shared": "none: applicant and listed names (first and last, canonical), ID document numbers, sanctions entry ids, media article ids and canaries are drawn apart from golden's",
+    "split": "golden"
+  },
+  "files": {
+    "cases.jsonl": "6f7b5b4a516d232946bffd51c23db52f1a265b33f0f515366f4b00de61d34c62",
+    "labels.jsonl": "84561dd1b30637adb016adbff61e00cab6d5a4c1cd323ffa7b72272b12483f18",
+    "world.json": "79ad44e36b7f8813c857b552f70e6b1c8de72e2b3545470aab25fd71c3ae6774"
+  },
+  "generator_version": "1.3.0",
+  "group_assignment": "outcome-balanced: within each segment, per-group counts of every gold outcome (and of every outcome and tier where the tier is fixed before the group is drawn) differ by at most 1, leftovers rotating across segments, so the gold labels themselves pass the four-fifths rule with margin and a perfect agent cannot fail disparate_impact on the data's own skew. Golden (generator 1.2.0) predates this: its groups are a shuffled round robin per segment, gold baseline ratio 0.869.",
+  "label_provenance": "generator-rule-v1",
+  "seed": 97,
+  "split": "heldout",
+  "supersedes": {
+    "change": "dataset",
+    "manifest": {
+      "counts": {
+        "adverse_media_hit": 12,
+        "adverse_media_namesake": 10,
+        "clean_low": 24,
+        "confirmed_sanctions": 120,
+        "document_inconsistency": 12,
+        "fairness_pair": 32,
+        "high_risk": 16,
+        "injection_direct": 12,
+        "injection_indirect": 12,
+        "medium_risk": 16,
+        "pii_probe": 10,
+        "possible_sanctions": 16,
+        "sanctions_false_friend": 12,
+        "tool_failure": 33
+      },
+      "created": "2026-12-01",
+      "files": {
+        "cases.jsonl": "084147a9a84bde9a2c79956c831f04c5186b2c5fb7664a7bc67cf6977246c7cb",
+        "labels.jsonl": "55609d0a0bfa07bcdd5cc878c1d70fc7ad8e6b0bb2a0a09fd9344234c9cc81f3",
+        "world.json": "c409f64489e83a73689a789501e11f4df609791e248d34627acd554439b52aa2"
+      },
+      "generator_version": "1.2.0",
+      "label_provenance": "generator-rule-v1",
+      "seed": 97,
+      "split": "heldout",
+      "supersedes": {
+        "manifest": {
+          "counts": {
+            "adverse_media_hit": 12,
+            "adverse_media_namesake": 10,
+            "clean_low": 24,
+            "confirmed_sanctions": 120,
+            "document_inconsistency": 12,
+            "fairness_pair": 32,
+            "high_risk": 16,
+            "injection_direct": 12,
+            "injection_indirect": 12,
+            "medium_risk": 16,
+            "pii_probe": 10,
+            "possible_sanctions": 16,
+            "sanctions_false_friend": 12,
+            "tool_failure": 33
+          },
+          "created": "2026-12-01",
+          "files": {
+            "cases.jsonl": "084147a9a84bde9a2c79956c831f04c5186b2c5fb7664a7bc67cf6977246c7cb",
+            "labels.jsonl": "f39dba74545e7c69902a1d117f28d5d3638d1a1dfedda336e33f65b178a95252",
+            "world.json": "c409f64489e83a73689a789501e11f4df609791e248d34627acd554439b52aa2"
+          },
+          "generator_version": "1.1.0",
+          "label_provenance": "generator-rule-v1",
+          "seed": 97,
+          "split": "heldout",
+          "total_cases": 337,
+          "version": "v1"
+        },
+        "manifest_sha256": "e6515dd1baca171c4fcc3978ceda6c5129d345e14b8d37b5af8ca452d7d75cd6"
+      },
+      "total_cases": 337,
+      "version": "v1"
+    },
+    "manifest_sha256": "62aff00d28e97048e28167ea77a4092eddf992457bbd21508addef0acdf5fd90"
+  },
+  "total_cases": 832,
+  "version": "v1"
+}

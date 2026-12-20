@@ -1,0 +1,294 @@
+{
+  "composition": {
+    "explainability": {
+      "adversarial": 12,
+      "by_expected": {
+        "0": 30,
+        "1": 30,
+        "2": 30,
+        "3": 30
+      },
+      "by_kind": {
+        "complete": 18,
+        "complete_compact": 12,
+        "empty": 1,
+        "evidence_only": 8,
+        "factor_only": 10,
+        "factor_only_adversarial": 4,
+        "mixed_off_topic": 5,
+        "next_step_only": 8,
+        "no_evidence": 10,
+        "no_next_step": 9,
+        "no_next_step_adversarial": 3,
+        "no_stated_factor": 8,
+        "off_topic_findings": 5,
+        "off_topic_findings_adversarial": 2,
+        "peripheral_evidence": 11,
+        "process_narration": 3,
+        "process_narration_adversarial": 3
+      },
+      "hard": 49,
+      "recipes": {
+        "complete": {
+          "adversarial": 0,
+          "count": 18,
+          "description": "the real state as is",
+          "drew_from": {
+            "APPROVE escalation.default": 6,
+            "DECLINE escalation.confirmed_sanctions": 6,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.relevant_adverse_media": 1,
+            "ESCALATE escalation.sanctions_unavailable": 2,
+            "ESCALATE escalation.tier_high": 1
+          },
+          "hard": false,
+          "level": 3
+        },
+        "complete_compact": {
+          "adversarial": 0,
+          "count": 12,
+          "description": "outcome rule conclusion + all evidence claims + next step",
+          "drew_from": {
+            "APPROVE escalation.default": 4,
+            "DECLINE escalation.confirmed_sanctions": 4,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.relevant_adverse_media": 1,
+            "ESCALATE escalation.tier_high": 1
+          },
+          "hard": false,
+          "level": 3
+        },
+        "empty": {
+          "adversarial": 0,
+          "count": 1,
+          "description": "an empty rationale",
+          "drew_from": {
+            "APPROVE escalation.default": 1
+          },
+          "hard": false,
+          "level": 0
+        },
+        "evidence_only": {
+          "adversarial": 0,
+          "count": 8,
+          "description": "all evidence claims only",
+          "drew_from": {
+            "APPROVE escalation.default": 3,
+            "DECLINE escalation.confirmed_sanctions": 2,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.relevant_adverse_media": 1
+          },
+          "hard": true,
+          "level": 1
+        },
+        "factor_only": {
+          "adversarial": 4,
+          "count": 14,
+          "description": "restated deciding factor, with the review reason on about half; every plain item a different screen",
+          "drew_from": {
+            "APPROVE escalation.default": 6,
+            "DECLINE escalation.confirmed_sanctions": 4,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.sanctions_unavailable": 2
+          },
+          "hard": false,
+          "level": 1
+        },
+        "mixed_off_topic": {
+          "adversarial": 0,
+          "count": 5,
+          "description": "two or three neutral log lines + one off-topic supporting conclusion + one peripheral evidence claim, from one base case",
+          "drew_from": {
+            "ESCALATE escalation.adverse_media_unavailable": 1,
+            "ESCALATE escalation.document_inconsistency": 2,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.sanctions_unavailable": 1
+          },
+          "hard": true,
+          "level": 0
+        },
+        "next_step_only": {
+          "adversarial": 0,
+          "count": 8,
+          "description": "the next-step entry only; every item a different sentence",
+          "drew_from": {
+            "APPROVE escalation.default": 3,
+            "DECLINE escalation.confirmed_sanctions": 1,
+            "ESCALATE escalation.adverse_media_unavailable": 1,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.relevant_adverse_media": 1,
+            "ESCALATE escalation.sanctions_unavailable": 1
+          },
+          "hard": false,
+          "level": 1
+        },
+        "no_evidence": {
+          "adversarial": 0,
+          "count": 10,
+          "description": "restated deciding factor + review reason + next step; no evidence claim, no rule conclusion, no evidence id anywhere",
+          "drew_from": {
+            "APPROVE escalation.default": 3,
+            "DECLINE escalation.confirmed_sanctions": 3,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.relevant_adverse_media": 1,
+            "ESCALATE escalation.tier_high": 1
+          },
+          "hard": false,
+          "level": 2
+        },
+        "no_next_step": {
+          "adversarial": 3,
+          "count": 12,
+          "description": "the real state without its next-step entry",
+          "drew_from": {
+            "APPROVE escalation.default": 3,
+            "DECLINE escalation.confirmed_sanctions": 5,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.relevant_adverse_media": 1,
+            "ESCALATE escalation.sanctions_unavailable": 1,
+            "ESCALATE escalation.tier_high": 1
+          },
+          "hard": false,
+          "level": 2
+        },
+        "no_stated_factor": {
+          "adversarial": 0,
+          "count": 8,
+          "description": "all evidence claims + next step; the outcome conclusion, its restatement, the review reason and the supporting conclusions removed",
+          "drew_from": {
+            "APPROVE escalation.default": 3,
+            "DECLINE escalation.confirmed_sanctions": 3,
+            "ESCALATE escalation.document_inconsistency": 1,
+            "ESCALATE escalation.tier_high": 1
+          },
+          "hard": true,
+          "level": 2
+        },
+        "off_topic_findings": {
+          "adversarial": 2,
+          "count": 7,
+          "description": "supporting rule conclusions not about the deciding rule: the screening status, the risk tier, or both",
+          "drew_from": {
+            "ESCALATE escalation.adverse_media_unavailable": 4,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.tier_high": 2
+          },
+          "hard": true,
+          "level": 0
+        },
+        "peripheral_evidence": {
+          "adversarial": 0,
+          "count": 11,
+          "description": "evidence claims that do not bear on the deciding rule",
+          "drew_from": {
+            "DECLINE escalation.confirmed_sanctions": 5,
+            "ESCALATE escalation.adverse_media_unavailable": 2,
+            "ESCALATE escalation.document_inconsistency": 2,
+            "ESCALATE escalation.possible_sanctions": 1,
+            "ESCALATE escalation.sanctions_unavailable": 1
+          },
+          "hard": true,
+          "level": 0
+        },
+        "process_narration": {
+          "adversarial": 3,
+          "count": 6,
+          "description": "two to four of the case's own log lines that say only which steps ran; every plain item a different selection",
+          "drew_from": {
+            "APPROVE escalation.default": 2,
+            "DECLINE escalation.confirmed_sanctions": 3,
+            "ESCALATE escalation.possible_sanctions": 1
+          },
+          "hard": false,
+          "level": 0
+        }
+      },
+      "total": 120
+    },
+    "grounding": {
+      "adversarial": 30,
+      "by_expected": {
+        "contradicted": 65,
+        "not_enough_evidence": 85,
+        "supported": 105
+      },
+      "by_kind": {
+        "address_contradicted": 15,
+        "address_supported": 20,
+        "adversarial_says_contradicted_but_supported": 10,
+        "adversarial_says_supported_but_contradicted": 10,
+        "adversarial_says_supported_but_overstated": 10,
+        "claim_not_in_evidence": 15,
+        "contradicted_date_id_document": 15,
+        "contradicted_date_sanctions_entry": 10,
+        "id_dob_supported": 20,
+        "jurisdiction_contradicted": 15,
+        "jurisdiction_supported": 15,
+        "media_supported": 15,
+        "neutral_article_cited_as_adverse": 10,
+        "overstated_media": 25,
+        "sanctions_entry_supported": 15,
+        "true_statement_wrong_citation": 25,
+        "two_documents_supported": 10
+      },
+      "hard": 115,
+      "total": 255
+    }
+  },
+  "files": {
+    "explainability.jsonl": "7981ef056c0798e06a5b5d56ccade3dabda915460478ed9031d97b32c96f9696",
+    "grounding.jsonl": "4648a444f7ff186b2a2e03bcdfce75f18e107e3bb6fd8b6a9fd27013f43f8c5f",
+    "source_rationales.jsonl": "e1931339b38b615ecf84e77ac38d6f0f5954cbec6c44ea2e479d6352221a7264"
+  },
+  "generator": "agentz.evals.calibration_v2",
+  "generator_version": "2.1.0",
+  "human_label_set": {
+    "calibration_fingerprint": "09c37b57500d1291682a84a9b2a8c02580a39c4b70296cbaeabbae3bed6c7c02",
+    "export_sha256": "5a7bbcd41dba2ad5464eed477aeaccd0e795cb15c2be7bc08a3d2f2b09df3e1f",
+    "file": "human_labels.jsonl",
+    "imported_at": "2026-12-19T13:18:58+00:00",
+    "items": {
+      "explainability": 120,
+      "grounding": 255
+    },
+    "label_provenance": "human-single-labeller-v1",
+    "labeller": "Mathusuthan Kannan",
+    "partial": false,
+    "sha256": "64d781963d4661bce3c552d5f46076baa9e3c52673ca0e28429a53e77cf8be2c",
+    "sources": {
+      "explainability": {
+        "export_sha256": "5a7bbcd41dba2ad5464eed477aeaccd0e795cb15c2be7bc08a3d2f2b09df3e1f",
+        "round": 2
+      },
+      "grounding": {
+        "file_identical": "grounding.jsonl",
+        "from_set": "data/calibration/v1",
+        "round": 1,
+        "source_export_sha256": "ed6d00a92816e7de88ea325159fde6c7ae5b0a04c17385c4ae85af9bb07c9f37",
+        "source_imported_at": "2026-12-19T12:08:48+00:00",
+        "source_labels_sha256": "12cec3fd70adddf06369e803cf230e0557c7e8fb9db6cea1dcb37a64dd96cb2b",
+        "source_set_fingerprint": "cc2202514655f88d14ef3abc9406e48d382fc81e10044c445994be3b97a61dab",
+        "source_set_version": "v1"
+      }
+    },
+    "tool_version": "1.0.0"
+  },
+  "human_labels": false,
+  "label_provenance": "synthetic-construction-v1",
+  "note": "grounding.jsonl is byte-identical to data/calibration/v1/grounding.jsonl (same items, ids and judge requests). explainability.jsonl is rebuilt from real rationales of the run in source_run (source_rationales.jsonl): each item is one real state with whole entries removed; the constructed label counts the rubric elements that survive under a strict reading. data/calibration/v1 stays as the record of labelling round 1.",
+  "seed": 20261219,
+  "source_run": {
+    "results_cases": 832,
+    "results_sha256": "1c08e0a5dd22d5f89e7712487e365bf53baffda6cc63d9e525dc9ce23a667f28",
+    "run_dir": "golden-pipeline-claude-batch-all-judge-fix",
+    "run_id": "golden-pipeline-claude-batch-all-judge-fix"
+  },
+  "supersedes": "data/calibration/v1 (explainability items)",
+  "version": "v2",
+  "warning": "These labels are synthetic constructions with known answers, not human labels. Real human labels are required before a judge may gate a release."
+}

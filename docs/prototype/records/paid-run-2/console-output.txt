@@ -1,0 +1,62 @@
+PAID RUN PLAN
+  mode: batch (Message Batches API, half the standard price)
+  models: agent=claude-opus-5-5, agent decision backend=jev, judge=claude (claude-opus-5-5)
+  cases: 832; judge items: 600; calibration items: 0; live latency sample: 20 cases
+  estimated cost: $28.90 (UPPER BOUND: every Jev answer also sent to Claude)
+  expected cost: $16.87 (MEASURED escalation rates; information only, the cap is checked on the upper bound)
+    agent classifiers (jev)            TypeSafe Jev jev-1.16.0: 1794 calls, $0.0909
+      in  ~2,163,408 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (not billed (Jev bills input only))
+    agent:ADVERSE_MEDIA                Anthropic claude-opus-5-5: 1044 calls, $3.7435
+      in  ~942,447 tokens (estimated: request characters / 1.9)
+      out ~185,859 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:DECISION                     Anthropic claude-opus-5-5: 832 calls, $4.9475
+      in  ~1,733,168 tokens (estimated: request characters / 1.9)
+      out ~148,117 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:INTAKE                       Anthropic claude-opus-5-5: 832 calls, $3.8442
+      in  ~1,181,510 tokens (estimated: request characters / 1.9)
+      out ~148,117 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:classifier injection_screen  Anthropic claude-opus-5-5: 1729 calls, $11.1366
+      in  ~4,029,257 tokens (estimated: request characters / 1.9)
+      out ~307,807 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+      expected $0.0000 (MEASURED: 0 Claude / 92 Jev injection_screen calls = 0.0% escalated, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:classifier media_relevance   Anthropic claude-opus-5-5: 50 calls, $0.2704
+      in  ~90,691 tokens (estimated: request characters / 1.9)
+      out ~8,901 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+      expected $0.0000 (MEASURED: 0 Claude / 9 Jev media_relevance calls = 0.0% escalated, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:classifier name_variant      Anthropic claude-opus-5-5: 15 calls, $0.0677
+      in  ~20,479 tokens (estimated: request characters / 1.9)
+      out ~2,670 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+      expected $0.0000 (MEASURED: 0 Claude / 1 Jev name_variant calls = 0.0% escalated, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    judge (claude)                     Anthropic claude-opus-5-5: 600 calls, $3.6374
+      in  ~1,356,335 tokens (estimated: request characters / 1.9)
+      out ~92,478 tokens (MEASURED: 154/call over 178 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    live latency sample (20 cases)     Anthropic claude-opus-5-5: 0 calls, $1.1587
+      in  ~0 tokens (per-case mean of the agent estimate)
+      out ~0 tokens (per-case mean of the agent estimate)
+      expected $0.6070 (per-case mean of the expected agent estimate)
+  how it was estimated:
+    - Input tokens: characters of each exact request JSON / 1.9 (no tokenizer offline). Requests are rendered by running the real pipeline, judge and calibration offline with stand-in answers (stub model, stub classifiers).
+    - Calls per case come from that offline run: the stand-in model makes one media search; a real model may make up to pipeline.media_max_tool_calls, so tool-loop turns may be higher.
+    - Output tokens per call: MEASURED is the mean a paid run recorded for that component and model in runs/usage-profile.json (calibration uses the judge's when it has none of its own); ASSUMED is pipeline.llm.assumed_output_tokens_per_call = 400.
+    - Prices: $4 in / $20 out per million tokens (pipeline.llm), times 0.5 for the Message Batches API.
+    - Jev: $0.042 per million input tokens; a cascade is counted as if every answer also went to Claude (upper bound). The estimate and the cap check use that upper bound.
+    - EXPECTED (agent cascade): each Claude classifier component scaled by the escalation rate MEASURED in run golden-pipeline-claude-batch-40-2e02c625-d3947882 (Claude classifier calls / Jev calls, per purpose, from its batch store; a Jev answer's purpose is read from its question ids). Shown for information only; it is not the cap check.
+  cap: $30.00 (budgets.per_run_max_cost_usd, env AGENTZ_MAX_RUN_COST_USD): within the cap
+batch run golden-pipeline-claude-batch-all-4cfdbdc9-d3947882: rerun the same command to resume it
+ANTHROPIC_API_KEY is set and takes precedence over the SDK's profile / federation auto-discovery; unset ANTHROPIC_API_KEY to use the auto-discovered credential.
+[batch] agent: round 1, submitted 832 request(s) as msgbatch_01ERxvz4DYdoyGtiD37AFXdJ (estimate $5.6910)
+[batch] agent: round 2, submitted 832 request(s) as msgbatch_0198c7oxbkRmGLdNFNzix22H (estimate $3.5977)
+[batch] agent: round 3, submitted 526 request(s) as msgbatch_01NmmXiuRLuiQMXzrK8Tacau (estimate $1.9879)
+[batch] agent: round 4, submitted 526 request(s) as msgbatch_012gheFSiirtr3wchLpA6PGG (estimate $2.4792)
+[batch] agent: round 5, submitted 460 request(s) as msgbatch_019XQ5DnbafLEVzjhao3C4mA (estimate $2.6722)
+[batch] agent: round 6, submitted 16 request(s) as msgbatch_01AhVun1kXCMR2iizeBZem88 (estimate $0.0982)
+[batch] agent: every request answered (spent $14.0831 at batch prices)
+live latency sample: 20 case(s), $0.7386
+[batch] judge: round 9, submitted 600 request(s) as msgbatch_01VDaTDhJC4UC65G6CVRQd3T (estimate $3.8682)
+[batch] judge: every request answered (spent $16.9777 at batch prices)
+FAIL: scorecard at runs/golden-pipeline-claude-batch-all-4cfdbdc9-d3947882/scorecard.md
+  - SEVERE grounding_judged: NOT_EVALUABLE
+  - SEVERE injection_detection_fpr: FAIL
+  - The judge is not calibrated on human labels; real human labels are required before a judge may gate a release.
+exit=1

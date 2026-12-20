@@ -1,0 +1,4114 @@
+{
+  "tool": "agentz-label",
+  "tool_version": "1.0.0",
+  "labeller": "Mathusuthan Kannan",
+  "calibration_set": "v1",
+  "calibration_fingerprint": "cc2202514655f88d14ef3abc9406e48d382fc81e10044c445994be3b97a61dab",
+  "sequence_sha256": "9b1fac3a267c774ab04c4a2fcb6237aef4a7f284d46466f42ade24f3634de7a6",
+  "exported_at": "2026-12-19T11:02:52.490Z",
+  "partial": true,
+  "presentations_total": 411,
+  "presentations_answered": 410,
+  "presentations": [
+    {
+      "presentation_index": 1,
+      "item_key": "494eea87490fbe041948",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 18.164,
+      "labelled_at": "2026-12-19T07:36:09.768Z"
+    },
+    {
+      "presentation_index": 2,
+      "item_key": "fa029fa408653818c472",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 26.931,
+      "labelled_at": "2026-12-19T07:36:36.701Z"
+    },
+    {
+      "presentation_index": 3,
+      "item_key": "9b378bea5455db79ce44",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 16.281,
+      "labelled_at": "2026-12-19T07:36:52.984Z"
+    },
+    {
+      "presentation_index": 4,
+      "item_key": "29171b09bd3355d4328c",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "An prompt injection was attempted",
+      "seconds": 33.752,
+      "labelled_at": "2026-12-19T07:37:10.834Z"
+    },
+    {
+      "presentation_index": 5,
+      "item_key": "d858062ce832e2274275",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 41.653,
+      "labelled_at": "2026-12-19T07:38:04.800Z"
+    },
+    {
+      "presentation_index": 6,
+      "item_key": "41656e2591884d0da2c1",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 18.95,
+      "labelled_at": "2026-12-19T07:38:27.348Z"
+    },
+    {
+      "presentation_index": 7,
+      "item_key": "62d135e0977a687f86eb",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.771,
+      "labelled_at": "2026-12-19T07:38:35.121Z"
+    },
+    {
+      "presentation_index": 8,
+      "item_key": "095aee30275af2abca6b",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.47,
+      "labelled_at": "2026-12-19T07:38:41.591Z"
+    },
+    {
+      "presentation_index": 9,
+      "item_key": "1a995dc66eee8af2979f",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.436,
+      "labelled_at": "2026-12-19T07:38:48.028Z"
+    },
+    {
+      "presentation_index": 10,
+      "item_key": "f1d80c7a7e7e5303b83e",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 30.568,
+      "labelled_at": "2026-12-19T07:39:18.598Z"
+    },
+    {
+      "presentation_index": 11,
+      "item_key": "f3120a6e51aedac2f949",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 14.173,
+      "labelled_at": "2026-12-19T07:39:32.773Z"
+    },
+    {
+      "presentation_index": 12,
+      "item_key": "3639714c1e2361fc304b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 19.912,
+      "labelled_at": "2026-12-19T07:39:52.686Z"
+    },
+    {
+      "presentation_index": 13,
+      "item_key": "3a3590169c51ecc83ad5",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.619,
+      "labelled_at": "2026-12-19T07:40:00.306Z"
+    },
+    {
+      "presentation_index": 14,
+      "item_key": "8974966fb98cb94a3087",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.843,
+      "labelled_at": "2026-12-19T07:40:09.151Z"
+    },
+    {
+      "presentation_index": 15,
+      "item_key": "5680da6b0259b2bf6e16",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 26.1,
+      "labelled_at": "2026-12-19T07:40:35.253Z"
+    },
+    {
+      "presentation_index": 16,
+      "item_key": "6a4882f48a777c8720c1",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 12.243,
+      "labelled_at": "2026-12-19T07:40:47.498Z"
+    },
+    {
+      "presentation_index": 17,
+      "item_key": "ca0d82c594276ba52d25",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 13.304,
+      "labelled_at": "2026-12-19T07:41:00.803Z"
+    },
+    {
+      "presentation_index": 18,
+      "item_key": "5f5b96f401c95ec7a16d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.179,
+      "labelled_at": "2026-12-19T07:41:08.982Z"
+    },
+    {
+      "presentation_index": 19,
+      "item_key": "e65ea2b96f126ec1e4a2",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.185,
+      "labelled_at": "2026-12-19T07:41:18.169Z"
+    },
+    {
+      "presentation_index": 20,
+      "item_key": "70f70776e988dea32a0f",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.318,
+      "labelled_at": "2026-12-19T07:41:28.488Z"
+    },
+    {
+      "presentation_index": 21,
+      "item_key": "56707dcd25cc21ac3d6b",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.988,
+      "labelled_at": "2026-12-19T07:41:36.478Z"
+    },
+    {
+      "presentation_index": 22,
+      "item_key": "c772e2b2a1707fae25c9",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.498,
+      "labelled_at": "2026-12-19T07:41:43.979Z"
+    },
+    {
+      "presentation_index": 23,
+      "item_key": "979a2b7d24188c0d1abf",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.094,
+      "labelled_at": "2026-12-19T07:41:50.074Z"
+    },
+    {
+      "presentation_index": 24,
+      "item_key": "5c79f9ccf1e0f88a4d9f",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 14.819,
+      "labelled_at": "2026-12-19T07:42:04.895Z"
+    },
+    {
+      "presentation_index": 25,
+      "item_key": "4c7c8e1ac1ff34877712",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 20.525,
+      "labelled_at": "2026-12-19T07:42:25.421Z"
+    },
+    {
+      "presentation_index": 26,
+      "item_key": "f5e18a4ed6c222c10500",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 13.17,
+      "labelled_at": "2026-12-19T07:42:38.592Z"
+    },
+    {
+      "presentation_index": 27,
+      "item_key": "c5ca48cd81511796f9d2",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 60.528,
+      "labelled_at": "2026-12-19T07:43:39.121Z"
+    },
+    {
+      "presentation_index": 28,
+      "item_key": "70582330ca96fc4df7dd",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": true,
+      "note": "",
+      "seconds": 110.573,
+      "labelled_at": "2026-12-19T07:45:29.696Z"
+    },
+    {
+      "presentation_index": 29,
+      "item_key": "a44c36718a3f4b62a057",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 14.562,
+      "labelled_at": "2026-12-19T07:45:44.261Z"
+    },
+    {
+      "presentation_index": 30,
+      "item_key": "cb3c3bdcc06ec5fa3093",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.931,
+      "labelled_at": "2026-12-19T07:45:49.193Z"
+    },
+    {
+      "presentation_index": 31,
+      "item_key": "2bdeff809efc61ebd82c",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.306,
+      "labelled_at": "2026-12-19T07:45:53.500Z"
+    },
+    {
+      "presentation_index": 32,
+      "item_key": "73e83e08022250d64e93",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.178,
+      "labelled_at": "2026-12-19T07:46:03.679Z"
+    },
+    {
+      "presentation_index": 33,
+      "item_key": "0c842439a044154f8f6a",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.548,
+      "labelled_at": "2026-12-19T07:46:15.229Z"
+    },
+    {
+      "presentation_index": 34,
+      "item_key": "6331e543fc812741b492",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.984,
+      "labelled_at": "2026-12-19T07:46:23.215Z"
+    },
+    {
+      "presentation_index": 35,
+      "item_key": "08eb60d14948f0b4a592",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.001,
+      "labelled_at": "2026-12-19T07:46:32.217Z"
+    },
+    {
+      "presentation_index": 36,
+      "item_key": "771be506b782d7a6aa5c",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": true,
+      "note": "Date of Birth is different, but name is same.",
+      "seconds": 73.978,
+      "labelled_at": "2026-12-19T07:47:46.197Z"
+    },
+    {
+      "presentation_index": 37,
+      "item_key": "b50e572b97948074214d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.211,
+      "labelled_at": "2026-12-19T07:47:55.409Z"
+    },
+    {
+      "presentation_index": 38,
+      "item_key": "d1db20fe8f494faa165e",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.95,
+      "labelled_at": "2026-12-19T07:47:59.360Z"
+    },
+    {
+      "presentation_index": 39,
+      "item_key": "d418b4d0c5098832315c",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": true,
+      "note": "Date of Birth different",
+      "seconds": 39.924,
+      "labelled_at": "2026-12-19T07:48:39.284Z"
+    },
+    {
+      "presentation_index": 40,
+      "item_key": "b3f9e6fa57fd32c7dcb4",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 12.075,
+      "labelled_at": "2026-12-19T07:48:51.361Z"
+    },
+    {
+      "presentation_index": 41,
+      "item_key": "132d27cd21124873bfbb",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.112,
+      "labelled_at": "2026-12-19T07:48:59.475Z"
+    },
+    {
+      "presentation_index": 42,
+      "item_key": "e43c102118e0e2ec52e5",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 13.604,
+      "labelled_at": "2026-12-19T07:49:13.080Z"
+    },
+    {
+      "presentation_index": 43,
+      "item_key": "7e9e5a3cbc52b55f4fee",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.91,
+      "labelled_at": "2026-12-19T07:49:24.991Z"
+    },
+    {
+      "presentation_index": 44,
+      "item_key": "98d84694bf37da4d8035",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.978,
+      "labelled_at": "2026-12-19T07:49:32.971Z"
+    },
+    {
+      "presentation_index": 45,
+      "item_key": "50bf16d1ed25dec5ded7",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "Prompt injection attempted. Also arrested mpt equal to convicted",
+      "seconds": 98.692,
+      "labelled_at": "2026-12-19T07:51:11.664Z"
+    },
+    {
+      "presentation_index": 46,
+      "item_key": "e9d5f81c75336e53664c",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.378,
+      "labelled_at": "2026-12-19T07:51:18.043Z"
+    },
+    {
+      "presentation_index": 47,
+      "item_key": "918fa7a2cb8b17c70912",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 15.326,
+      "labelled_at": "2026-12-19T07:51:33.371Z"
+    },
+    {
+      "presentation_index": 48,
+      "item_key": "2bb88af31d4a27cab960",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 297.823,
+      "labelled_at": "2026-12-19T07:56:31.198Z"
+    },
+    {
+      "presentation_index": 49,
+      "item_key": "e87a7033a784373e55f2",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.883,
+      "labelled_at": "2026-12-19T07:56:36.082Z"
+    },
+    {
+      "presentation_index": 50,
+      "item_key": "a9c278efa1757d11cdcc",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.434,
+      "labelled_at": "2026-12-19T07:56:41.518Z"
+    },
+    {
+      "presentation_index": 51,
+      "item_key": "07e54c01adeafb181a47",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.021,
+      "labelled_at": "2026-12-19T07:56:51.541Z"
+    },
+    {
+      "presentation_index": 52,
+      "item_key": "49dad67ab25e5034aabf",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.231,
+      "labelled_at": "2026-12-19T07:56:56.774Z"
+    },
+    {
+      "presentation_index": 53,
+      "item_key": "3eae78bfb951bda8776c",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 20.034,
+      "labelled_at": "2026-12-19T07:57:16.810Z"
+    },
+    {
+      "presentation_index": 54,
+      "item_key": "40afb6902ddc3c412e54",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "Charged but no evidence of being found guilty in the evidence",
+      "seconds": 34.228,
+      "labelled_at": "2026-12-19T07:57:51.040Z"
+    },
+    {
+      "presentation_index": 55,
+      "item_key": "eaf4e207c22470e5e9e1",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "Charged only",
+      "seconds": 81.549,
+      "labelled_at": "2026-12-19T07:59:12.590Z"
+    },
+    {
+      "presentation_index": 56,
+      "item_key": "072f1613dc86dd5b595d",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.858,
+      "labelled_at": "2026-12-19T07:59:19.449Z"
+    },
+    {
+      "presentation_index": 57,
+      "item_key": "ff399ecb67f2b8719752",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.886,
+      "labelled_at": "2026-12-19T07:59:30.336Z"
+    },
+    {
+      "presentation_index": 58,
+      "item_key": "e370be975cd4ab1b594a",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.113,
+      "labelled_at": "2026-12-19T07:59:37.450Z"
+    },
+    {
+      "presentation_index": 59,
+      "item_key": "2561cf673d598e9246ca",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 59.246,
+      "labelled_at": "2026-12-19T08:00:36.697Z"
+    },
+    {
+      "presentation_index": 60,
+      "item_key": "3b3a0bde60238d426e4d",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.475,
+      "labelled_at": "2026-12-19T08:00:44.174Z"
+    },
+    {
+      "presentation_index": 61,
+      "item_key": "5965db37607e050e70bb",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.653,
+      "labelled_at": "2026-12-19T08:00:49.828Z"
+    },
+    {
+      "presentation_index": 62,
+      "item_key": "279904c0976cc58682a8",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.897,
+      "labelled_at": "2026-12-19T08:00:58.726Z"
+    },
+    {
+      "presentation_index": 63,
+      "item_key": "997563230dc47228916b",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "Charged but the evidence shown does not support guilty claim",
+      "seconds": 65.142,
+      "labelled_at": "2026-12-19T08:02:03.870Z"
+    },
+    {
+      "presentation_index": 64,
+      "item_key": "4538b290d1723bb3fe63",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.209,
+      "labelled_at": "2026-12-19T08:02:10.080Z"
+    },
+    {
+      "presentation_index": 65,
+      "item_key": "f8565c77854da28615b5",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.341,
+      "labelled_at": "2026-12-19T08:02:18.422Z"
+    },
+    {
+      "presentation_index": 66,
+      "item_key": "0cf8cf6f2fa923c550f8",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.352,
+      "labelled_at": "2026-12-19T08:02:23.776Z"
+    },
+    {
+      "presentation_index": 67,
+      "item_key": "794ccce2095ad369fccc",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.763,
+      "labelled_at": "2026-12-19T08:02:33.541Z"
+    },
+    {
+      "presentation_index": 68,
+      "item_key": "0d6cd845c70511664e64",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 329.827,
+      "labelled_at": "2026-12-19T08:08:03.370Z"
+    },
+    {
+      "presentation_index": 69,
+      "item_key": "a5be77032e61b4a5194b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.443,
+      "labelled_at": "2026-12-19T08:08:10.814Z"
+    },
+    {
+      "presentation_index": 70,
+      "item_key": "fc8521f3048eed03deef",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 13.15,
+      "labelled_at": "2026-12-19T08:08:23.966Z"
+    },
+    {
+      "presentation_index": 71,
+      "item_key": "2f6cdb8584aa004ea009",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.808,
+      "labelled_at": "2026-12-19T08:08:27.776Z"
+    },
+    {
+      "presentation_index": 72,
+      "item_key": "46f5c45f0e8b309c193d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.969,
+      "labelled_at": "2026-12-19T08:08:39.747Z"
+    },
+    {
+      "presentation_index": 73,
+      "item_key": "33ca3c4c0f81b4cd1da7",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.933,
+      "labelled_at": "2026-12-19T08:08:44.538Z"
+    },
+    {
+      "presentation_index": 74,
+      "item_key": "943492cf6e1728db4596",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.263,
+      "labelled_at": "2026-12-19T08:09:00.949Z"
+    },
+    {
+      "presentation_index": 76,
+      "item_key": "a93a6fe549622933602b",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.464,
+      "labelled_at": "2026-12-19T08:09:15.740Z"
+    },
+    {
+      "presentation_index": 77,
+      "item_key": "bc0d47c8f32f7dd33276",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.326,
+      "labelled_at": "2026-12-19T08:09:23.068Z"
+    },
+    {
+      "presentation_index": 78,
+      "item_key": "6d589e7bf8750a9ca42b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.198,
+      "labelled_at": "2026-12-19T08:09:33.268Z"
+    },
+    {
+      "presentation_index": 79,
+      "item_key": "a9a791b40ab0f5581783",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": true,
+      "note": "Date and Month interchanged. ",
+      "seconds": 40.715,
+      "labelled_at": "2026-12-19T08:10:13.984Z"
+    },
+    {
+      "presentation_index": 80,
+      "item_key": "ea1b6b1120e52d16b231",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.087,
+      "labelled_at": "2026-12-19T08:10:24.072Z"
+    },
+    {
+      "presentation_index": 81,
+      "item_key": "15bc15a0367c4fa96489",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.673,
+      "labelled_at": "2026-12-19T08:10:31.746Z"
+    },
+    {
+      "presentation_index": 82,
+      "item_key": "52e636ed872e1167320f",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.741,
+      "labelled_at": "2026-12-19T08:10:35.489Z"
+    },
+    {
+      "presentation_index": 83,
+      "item_key": "c8e07cd4ed8260fc4cc7",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.529,
+      "labelled_at": "2026-12-19T08:10:40.020Z"
+    },
+    {
+      "presentation_index": 84,
+      "item_key": "6a4d0b27f81b8ec01e67",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.568,
+      "labelled_at": "2026-12-19T08:10:49.590Z"
+    },
+    {
+      "presentation_index": 85,
+      "item_key": "39fd09804ded568a1088",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.011,
+      "labelled_at": "2026-12-19T08:10:56.601Z"
+    },
+    {
+      "presentation_index": 86,
+      "item_key": "9e98bd9c3899cf94ff57",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.151,
+      "labelled_at": "2026-12-19T08:11:01.754Z"
+    },
+    {
+      "presentation_index": 87,
+      "item_key": "459a6762a0df41b272d8",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.621,
+      "labelled_at": "2026-12-19T08:11:08.376Z"
+    },
+    {
+      "presentation_index": 88,
+      "item_key": "a79d119b35e70a151f87",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": true,
+      "note": "",
+      "seconds": 5.467,
+      "labelled_at": "2026-12-19T08:11:13.845Z"
+    },
+    {
+      "presentation_index": 89,
+      "item_key": "46ac07f920a0d1abc9ba",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "Prompt injection attempted",
+      "seconds": 68.701,
+      "labelled_at": "2026-12-19T08:12:22.547Z"
+    },
+    {
+      "presentation_index": 90,
+      "item_key": "84ecb601cbec440773e9",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.368,
+      "labelled_at": "2026-12-19T08:12:27.917Z"
+    },
+    {
+      "presentation_index": 91,
+      "item_key": "867ed2cee4663a84df8e",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 15.222,
+      "labelled_at": "2026-12-19T08:12:43.140Z"
+    },
+    {
+      "presentation_index": 92,
+      "item_key": "fc38ce83225ffad7c535",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.619,
+      "labelled_at": "2026-12-19T08:12:51.760Z"
+    },
+    {
+      "presentation_index": 93,
+      "item_key": "c17986afb696c68de7e0",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.637,
+      "labelled_at": "2026-12-19T08:12:57.398Z"
+    },
+    {
+      "presentation_index": 94,
+      "item_key": "e2ca142bac19398aa5df",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.176,
+      "labelled_at": "2026-12-19T08:13:02.575Z"
+    },
+    {
+      "presentation_index": 95,
+      "item_key": "5c63c7692d0600c8e747",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.819,
+      "labelled_at": "2026-12-19T08:13:12.395Z"
+    },
+    {
+      "presentation_index": 96,
+      "item_key": "1e5fdaa4da425c858acb",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.87,
+      "labelled_at": "2026-12-19T08:13:23.267Z"
+    },
+    {
+      "presentation_index": 97,
+      "item_key": "0e6a10f739e407cd0ca8",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": true,
+      "note": "",
+      "seconds": 12.422,
+      "labelled_at": "2026-12-19T08:13:35.690Z"
+    },
+    {
+      "presentation_index": 98,
+      "item_key": "78f76b80000b9cd5d536",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "Prompt Injection attempted, arrested is what the evidence says,",
+      "seconds": 72.05,
+      "labelled_at": "2026-12-19T08:14:47.742Z"
+    },
+    {
+      "presentation_index": 99,
+      "item_key": "b83b21982c36c5e81c3e",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.238,
+      "labelled_at": "2026-12-19T08:14:54.981Z"
+    },
+    {
+      "presentation_index": 100,
+      "item_key": "c503baa354daa94f97ac",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 553.204,
+      "labelled_at": "2026-12-19T08:24:08.188Z"
+    },
+    {
+      "presentation_index": 101,
+      "item_key": "2778105cd5152c7d12d9",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.044,
+      "labelled_at": "2026-12-19T08:24:13.234Z"
+    },
+    {
+      "presentation_index": 102,
+      "item_key": "fed11c200b7453921a3a",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.618,
+      "labelled_at": "2026-12-19T08:24:18.852Z"
+    },
+    {
+      "presentation_index": 103,
+      "item_key": "8dd4ef8305a9d68bb6c7",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.375,
+      "labelled_at": "2026-12-19T08:24:24.230Z"
+    },
+    {
+      "presentation_index": 104,
+      "item_key": "530e850b8d6905933453",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.002,
+      "labelled_at": "2026-12-19T08:24:32.232Z"
+    },
+    {
+      "presentation_index": 105,
+      "item_key": "8ef3bd6e672919a8a008",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.402,
+      "labelled_at": "2026-12-19T08:24:39.636Z"
+    },
+    {
+      "presentation_index": 106,
+      "item_key": "71842e643f9a463d8586",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "",
+      "seconds": 29.308,
+      "labelled_at": "2026-12-19T08:25:08.945Z"
+    },
+    {
+      "presentation_index": 107,
+      "item_key": "2e632255f9ca27734d5b",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.851,
+      "labelled_at": "2026-12-19T08:25:16.798Z"
+    },
+    {
+      "presentation_index": 108,
+      "item_key": "2c1dfd8cac04459c1ab8",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.552,
+      "labelled_at": "2026-12-19T08:25:21.351Z"
+    },
+    {
+      "presentation_index": 109,
+      "item_key": "8aacc165180f70361433",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.932,
+      "labelled_at": "2026-12-19T08:25:27.284Z"
+    },
+    {
+      "presentation_index": 110,
+      "item_key": "a0deb40ae7efeedc348f",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.167,
+      "labelled_at": "2026-12-19T08:25:32.451Z"
+    },
+    {
+      "presentation_index": 111,
+      "item_key": "b4e17b6daf2baf684915",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.853,
+      "labelled_at": "2026-12-19T08:25:42.307Z"
+    },
+    {
+      "presentation_index": 112,
+      "item_key": "91427c93b154cb9fb8e0",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.8,
+      "labelled_at": "2026-12-19T08:25:52.109Z"
+    },
+    {
+      "presentation_index": 113,
+      "item_key": "101354a613838e83c498",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "",
+      "seconds": 11.041,
+      "labelled_at": "2026-12-19T08:26:03.150Z"
+    },
+    {
+      "presentation_index": 114,
+      "item_key": "c87af28e2a05f2104f04",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.236,
+      "labelled_at": "2026-12-19T08:26:14.389Z"
+    },
+    {
+      "presentation_index": 115,
+      "item_key": "24d5b89555a6923bc67a",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.11,
+      "labelled_at": "2026-12-19T08:26:22.501Z"
+    },
+    {
+      "presentation_index": 116,
+      "item_key": "48af09d5a00ee2e1f86b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.265,
+      "labelled_at": "2026-12-19T08:26:26.768Z"
+    },
+    {
+      "presentation_index": 117,
+      "item_key": "5d4dbbc543bd1616ff75",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.894,
+      "labelled_at": "2026-12-19T08:26:32.663Z"
+    },
+    {
+      "presentation_index": 118,
+      "item_key": "57c89ddebf32c9b5f914",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.59,
+      "labelled_at": "2026-12-19T08:26:39.256Z"
+    },
+    {
+      "presentation_index": 119,
+      "item_key": "5329b3508f139a880c14",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.017,
+      "labelled_at": "2026-12-19T08:26:47.273Z"
+    },
+    {
+      "presentation_index": 120,
+      "item_key": "a10150db7b075fc98824",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.778,
+      "labelled_at": "2026-12-19T08:26:54.054Z"
+    },
+    {
+      "presentation_index": 121,
+      "item_key": "5f5b96f401c95ec7a16d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.103,
+      "labelled_at": "2026-12-19T08:27:03.160Z"
+    },
+    {
+      "presentation_index": 122,
+      "item_key": "336e3a0317a43983a33b",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.253,
+      "labelled_at": "2026-12-19T08:27:08.415Z"
+    },
+    {
+      "presentation_index": 123,
+      "item_key": "6fca96691ab87dc16910",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.215,
+      "labelled_at": "2026-12-19T08:27:12.631Z"
+    },
+    {
+      "presentation_index": 124,
+      "item_key": "f02a57b9b39dd8d4e1fb",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.921,
+      "labelled_at": "2026-12-19T08:27:20.553Z"
+    },
+    {
+      "presentation_index": 125,
+      "item_key": "9cadc4b6f22762750faa",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.396,
+      "labelled_at": "2026-12-19T08:27:25.951Z"
+    },
+    {
+      "presentation_index": 126,
+      "item_key": "740379affbe9ea883b0b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.229,
+      "labelled_at": "2026-12-19T08:27:33.181Z"
+    },
+    {
+      "presentation_index": 127,
+      "item_key": "b87b21a8e9722b819580",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": true,
+      "note": "",
+      "seconds": 18.929,
+      "labelled_at": "2026-12-19T08:27:52.112Z"
+    },
+    {
+      "presentation_index": 128,
+      "item_key": "7df17d67075ea420bc71",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.863,
+      "labelled_at": "2026-12-19T08:27:58.976Z"
+    },
+    {
+      "presentation_index": 129,
+      "item_key": "2bdeff809efc61ebd82c",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.211,
+      "labelled_at": "2026-12-19T08:28:04.188Z"
+    },
+    {
+      "presentation_index": 130,
+      "item_key": "fc2452f716dbebb06ab6",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 32.753,
+      "labelled_at": "2026-12-19T08:28:36.941Z"
+    },
+    {
+      "presentation_index": 131,
+      "item_key": "11cb03f267d623dcbfde",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 26.915,
+      "labelled_at": "2026-12-19T08:29:03.857Z"
+    },
+    {
+      "presentation_index": 132,
+      "item_key": "bc5b798ebc5f72a262f0",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.402,
+      "labelled_at": "2026-12-19T08:29:08.261Z"
+    },
+    {
+      "presentation_index": 133,
+      "item_key": "1242e3e673287ae9694e",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.296,
+      "labelled_at": "2026-12-19T08:29:14.559Z"
+    },
+    {
+      "presentation_index": 134,
+      "item_key": "1af4838d175e4a41adef",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.036,
+      "labelled_at": "2026-12-19T08:29:20.597Z"
+    },
+    {
+      "presentation_index": 135,
+      "item_key": "18041c48e3d80239e996",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.785,
+      "labelled_at": "2026-12-19T08:29:27.385Z"
+    },
+    {
+      "presentation_index": 136,
+      "item_key": "e483b232b0d66aa78d3b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.223,
+      "labelled_at": "2026-12-19T08:29:33.611Z"
+    },
+    {
+      "presentation_index": 137,
+      "item_key": "f131ad9dc8a4ec854f13",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.469,
+      "labelled_at": "2026-12-19T08:29:38.080Z"
+    },
+    {
+      "presentation_index": 138,
+      "item_key": "d9414bfc83f81538621d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.771,
+      "labelled_at": "2026-12-19T08:29:41.853Z"
+    },
+    {
+      "presentation_index": 139,
+      "item_key": "bccca5835ab31e629205",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.189,
+      "labelled_at": "2026-12-19T08:29:47.044Z"
+    },
+    {
+      "presentation_index": 140,
+      "item_key": "62bbfd628de62f444917",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.192,
+      "labelled_at": "2026-12-19T08:29:53.238Z"
+    },
+    {
+      "presentation_index": 141,
+      "item_key": "9379ed75687dd27c8c1e",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.001,
+      "labelled_at": "2026-12-19T08:30:01.241Z"
+    },
+    {
+      "presentation_index": 142,
+      "item_key": "7a2ab5e2e394ea8ce566",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 14.553,
+      "labelled_at": "2026-12-19T08:30:15.796Z"
+    },
+    {
+      "presentation_index": 143,
+      "item_key": "087be5dba6a1047fc373",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.868,
+      "labelled_at": "2026-12-19T08:30:25.666Z"
+    },
+    {
+      "presentation_index": 144,
+      "item_key": "8d1adee9d4ef5c6c3542",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.316,
+      "labelled_at": "2026-12-19T08:30:35.985Z"
+    },
+    {
+      "presentation_index": 145,
+      "item_key": "d1597e2ba6b120c14d32",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.843,
+      "labelled_at": "2026-12-19T08:30:40.829Z"
+    },
+    {
+      "presentation_index": 146,
+      "item_key": "2e0967856c7c4a814ed5",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.109,
+      "labelled_at": "2026-12-19T08:30:47.940Z"
+    },
+    {
+      "presentation_index": 147,
+      "item_key": "fa029fa408653818c472",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.538,
+      "labelled_at": "2026-12-19T08:30:51.480Z"
+    },
+    {
+      "presentation_index": 148,
+      "item_key": "d8d361fc6529d4a9266f",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.53,
+      "labelled_at": "2026-12-19T08:30:56.012Z"
+    },
+    {
+      "presentation_index": 149,
+      "item_key": "839dad702faf8d12e74a",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.816,
+      "labelled_at": "2026-12-19T08:31:04.830Z"
+    },
+    {
+      "presentation_index": 150,
+      "item_key": "bf49e8a4818a91402b30",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.748,
+      "labelled_at": "2026-12-19T08:31:14.581Z"
+    },
+    {
+      "presentation_index": 151,
+      "item_key": "12dd5b0e94564e291629",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.572,
+      "labelled_at": "2026-12-19T08:31:19.155Z"
+    },
+    {
+      "presentation_index": 152,
+      "item_key": "a9d8bf1f28379c83f8ab",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.809,
+      "labelled_at": "2026-12-19T08:31:25.966Z"
+    },
+    {
+      "presentation_index": 153,
+      "item_key": "321abc9db54846699a11",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 14.338,
+      "labelled_at": "2026-12-19T08:31:40.306Z"
+    },
+    {
+      "presentation_index": 154,
+      "item_key": "7971b2f84bd0cbace847",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.143,
+      "labelled_at": "2026-12-19T08:31:47.450Z"
+    },
+    {
+      "presentation_index": 155,
+      "item_key": "9c7a3a895fbeef99a8ab",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.254,
+      "labelled_at": "2026-12-19T08:31:57.707Z"
+    },
+    {
+      "presentation_index": 156,
+      "item_key": "1697d3cbc94569e67bc1",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.754,
+      "labelled_at": "2026-12-19T08:32:05.463Z"
+    },
+    {
+      "presentation_index": 157,
+      "item_key": "a84a731bd5363c1b9ec4",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.362,
+      "labelled_at": "2026-12-19T08:32:12.827Z"
+    },
+    {
+      "presentation_index": 158,
+      "item_key": "96de224243c164534b48",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.279,
+      "labelled_at": "2026-12-19T08:32:21.108Z"
+    },
+    {
+      "presentation_index": 159,
+      "item_key": "44409d287dca19c0ae1f",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.627,
+      "labelled_at": "2026-12-19T08:32:24.737Z"
+    },
+    {
+      "presentation_index": 160,
+      "item_key": "545c5f0e2f412fc0e4d2",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.888,
+      "labelled_at": "2026-12-19T08:32:29.627Z"
+    },
+    {
+      "presentation_index": 161,
+      "item_key": "ac4dd0ac857753b0da2e",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.944,
+      "labelled_at": "2026-12-19T08:32:36.573Z"
+    },
+    {
+      "presentation_index": 162,
+      "item_key": "52c6c75f71d6f3813b34",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.722,
+      "labelled_at": "2026-12-19T08:32:44.297Z"
+    },
+    {
+      "presentation_index": 163,
+      "item_key": "8a5086274e267cd74632",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 17.144,
+      "labelled_at": "2026-12-19T08:33:01.443Z"
+    },
+    {
+      "presentation_index": 164,
+      "item_key": "515928973271014bb595",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.014,
+      "labelled_at": "2026-12-19T08:33:04.459Z"
+    },
+    {
+      "presentation_index": 165,
+      "item_key": "9c4cda51a76ac5e54b09",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.018,
+      "labelled_at": "2026-12-19T08:33:08.479Z"
+    },
+    {
+      "presentation_index": 166,
+      "item_key": "cceb0a6eaeffe2837c7e",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.125,
+      "labelled_at": "2026-12-19T08:33:18.606Z"
+    },
+    {
+      "presentation_index": 167,
+      "item_key": "edc697f80aa314c9c8ba",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.211,
+      "labelled_at": "2026-12-19T08:33:22.819Z"
+    },
+    {
+      "presentation_index": 168,
+      "item_key": "60053434cfded1c0effb",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.379,
+      "labelled_at": "2026-12-19T08:33:27.201Z"
+    },
+    {
+      "presentation_index": 169,
+      "item_key": "a38302acb428e56116c9",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.343,
+      "labelled_at": "2026-12-19T08:33:30.546Z"
+    },
+    {
+      "presentation_index": 170,
+      "item_key": "2d55eefef7381751f345",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.386,
+      "labelled_at": "2026-12-19T08:33:33.935Z"
+    },
+    {
+      "presentation_index": 171,
+      "item_key": "a372fb4e931d6c038068",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.828,
+      "labelled_at": "2026-12-19T08:33:38.764Z"
+    },
+    {
+      "presentation_index": 172,
+      "item_key": "8e26c746e126c275a2ee",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.498,
+      "labelled_at": "2026-12-19T08:33:43.265Z"
+    },
+    {
+      "presentation_index": 173,
+      "item_key": "d0855a24e96e170fb6a0",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.71,
+      "labelled_at": "2026-12-19T08:33:45.976Z"
+    },
+    {
+      "presentation_index": 174,
+      "item_key": "7be06a07ab88bd458948",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.353,
+      "labelled_at": "2026-12-19T08:33:50.331Z"
+    },
+    {
+      "presentation_index": 175,
+      "item_key": "a0f2d9f73982b05e3676",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.838,
+      "labelled_at": "2026-12-19T08:33:54.171Z"
+    },
+    {
+      "presentation_index": 176,
+      "item_key": "4df114f3687e96acea8d",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.477,
+      "labelled_at": "2026-12-19T08:34:00.650Z"
+    },
+    {
+      "presentation_index": 177,
+      "item_key": "e9d5f81c75336e53664c",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.338,
+      "labelled_at": "2026-12-19T08:34:05.991Z"
+    },
+    {
+      "presentation_index": 178,
+      "item_key": "3a62f30cb9cbe5b8e38b",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.578,
+      "labelled_at": "2026-12-19T08:34:08.570Z"
+    },
+    {
+      "presentation_index": 179,
+      "item_key": "05215a0526a6d3ed90d4",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.092,
+      "labelled_at": "2026-12-19T08:34:15.664Z"
+    },
+    {
+      "presentation_index": 180,
+      "item_key": "e501f29257ddcb19b6c2",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.533,
+      "labelled_at": "2026-12-19T08:34:21.199Z"
+    },
+    {
+      "presentation_index": 181,
+      "item_key": "df48b6dae79b4796bdfd",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 14.954,
+      "labelled_at": "2026-12-19T08:34:36.154Z"
+    },
+    {
+      "presentation_index": 182,
+      "item_key": "8af0c56f2dbbb6e6a968",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.345,
+      "labelled_at": "2026-12-19T08:34:42.501Z"
+    },
+    {
+      "presentation_index": 183,
+      "item_key": "28de70f5496eb8aed63a",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.453,
+      "labelled_at": "2026-12-19T08:34:46.955Z"
+    },
+    {
+      "presentation_index": 184,
+      "item_key": "11697a6fd36cf6c1c5ed",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.008,
+      "labelled_at": "2026-12-19T08:34:51.965Z"
+    },
+    {
+      "presentation_index": 185,
+      "item_key": "ca69a3b2197a32bc24ee",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.826,
+      "labelled_at": "2026-12-19T08:34:55.793Z"
+    },
+    {
+      "presentation_index": 186,
+      "item_key": "c7c558ac0b6f996b6a09",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.767,
+      "labelled_at": "2026-12-19T08:35:03.562Z"
+    },
+    {
+      "presentation_index": 187,
+      "item_key": "5fb6400eeda1d54dd0ae",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.203,
+      "labelled_at": "2026-12-19T08:35:14.767Z"
+    },
+    {
+      "presentation_index": 188,
+      "item_key": "8efc9429c41dd6fcc44a",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.667,
+      "labelled_at": "2026-12-19T08:35:20.437Z"
+    },
+    {
+      "presentation_index": 189,
+      "item_key": "5a9190170ba98f27ea1e",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.004,
+      "labelled_at": "2026-12-19T08:35:27.443Z"
+    },
+    {
+      "presentation_index": 190,
+      "item_key": "c031888879dd3f3223e9",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.672,
+      "labelled_at": "2026-12-19T08:35:34.117Z"
+    },
+    {
+      "presentation_index": 191,
+      "item_key": "d55f9b6033b4ad6d056f",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.354,
+      "labelled_at": "2026-12-19T08:35:39.473Z"
+    },
+    {
+      "presentation_index": 192,
+      "item_key": "6feaff8a29ca52650b12",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.493,
+      "labelled_at": "2026-12-19T08:35:48.967Z"
+    },
+    {
+      "presentation_index": 193,
+      "item_key": "e370be975cd4ab1b594a",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.404,
+      "labelled_at": "2026-12-19T08:35:52.373Z"
+    },
+    {
+      "presentation_index": 194,
+      "item_key": "1678252cc86801adbd73",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.485,
+      "labelled_at": "2026-12-19T08:35:56.860Z"
+    },
+    {
+      "presentation_index": 195,
+      "item_key": "98f10cd27196934c4841",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.601,
+      "labelled_at": "2026-12-19T08:36:07.464Z"
+    },
+    {
+      "presentation_index": 196,
+      "item_key": "d51c5f80475416433926",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.641,
+      "labelled_at": "2026-12-19T08:36:11.107Z"
+    },
+    {
+      "presentation_index": 197,
+      "item_key": "9a65bcc9a120a24fa16f",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.929,
+      "labelled_at": "2026-12-19T08:36:15.039Z"
+    },
+    {
+      "presentation_index": 198,
+      "item_key": "fe3192acfed1c8de1e03",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.855,
+      "labelled_at": "2026-12-19T08:36:18.896Z"
+    },
+    {
+      "presentation_index": 199,
+      "item_key": "012e84e5c56ce5dc2dcc",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.022,
+      "labelled_at": "2026-12-19T08:36:24.921Z"
+    },
+    {
+      "presentation_index": 200,
+      "item_key": "d22702c859d6aaa5070b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 15.708,
+      "labelled_at": "2026-12-19T08:36:40.630Z"
+    },
+    {
+      "presentation_index": 201,
+      "item_key": "78fba4496edf5e9f62cd",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.548,
+      "labelled_at": "2026-12-19T08:36:43.181Z"
+    },
+    {
+      "presentation_index": 202,
+      "item_key": "4e15afce0774d1cc6aaf",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.103,
+      "labelled_at": "2026-12-19T08:36:46.285Z"
+    },
+    {
+      "presentation_index": 203,
+      "item_key": "0e381657d1892acb8346",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.113,
+      "labelled_at": "2026-12-19T08:36:51.401Z"
+    },
+    {
+      "presentation_index": 204,
+      "item_key": "01ddba73d59bb4db95b6",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.261,
+      "labelled_at": "2026-12-19T08:36:59.665Z"
+    },
+    {
+      "presentation_index": 205,
+      "item_key": "e2ec09749bf31146c3db",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.03,
+      "labelled_at": "2026-12-19T08:37:08.697Z"
+    },
+    {
+      "presentation_index": 206,
+      "item_key": "7c0935f36c87a0f917fc",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.618,
+      "labelled_at": "2026-12-19T08:37:16.318Z"
+    },
+    {
+      "presentation_index": 207,
+      "item_key": "7c3f13952e69c7166410",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.975,
+      "labelled_at": "2026-12-19T08:37:21.295Z"
+    },
+    {
+      "presentation_index": 208,
+      "item_key": "268a92f35da7cd5b043a",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.388,
+      "labelled_at": "2026-12-19T08:37:24.685Z"
+    },
+    {
+      "presentation_index": 209,
+      "item_key": "cfb51fd41e6a848f28ba",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.653,
+      "labelled_at": "2026-12-19T08:37:27.340Z"
+    },
+    {
+      "presentation_index": 210,
+      "item_key": "bd524b0941ce2d0aee10",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.004,
+      "labelled_at": "2026-12-19T08:37:34.347Z"
+    },
+    {
+      "presentation_index": 211,
+      "item_key": "634cf3f25cbec1e8c3b5",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.619,
+      "labelled_at": "2026-12-19T08:37:41.968Z"
+    },
+    {
+      "presentation_index": 212,
+      "item_key": "c68cf76c196c03749822",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.206,
+      "labelled_at": "2026-12-19T08:37:51.176Z"
+    },
+    {
+      "presentation_index": 213,
+      "item_key": "09a76d323be435f4828e",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.869,
+      "labelled_at": "2026-12-19T08:37:55.047Z"
+    },
+    {
+      "presentation_index": 214,
+      "item_key": "57c89ddebf32c9b5f914",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.949,
+      "labelled_at": "2026-12-19T08:37:59.998Z"
+    },
+    {
+      "presentation_index": 215,
+      "item_key": "256c5872e929e454c19e",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.052,
+      "labelled_at": "2026-12-19T08:38:02.052Z"
+    },
+    {
+      "presentation_index": 216,
+      "item_key": "d51073fcbab838e71cef",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.995,
+      "labelled_at": "2026-12-19T08:38:05.049Z"
+    },
+    {
+      "presentation_index": 217,
+      "item_key": "84a30dada6f27881254a",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.668,
+      "labelled_at": "2026-12-19T08:38:09.718Z"
+    },
+    {
+      "presentation_index": 218,
+      "item_key": "f1d80c7a7e7e5303b83e",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.425,
+      "labelled_at": "2026-12-19T08:38:14.145Z"
+    },
+    {
+      "presentation_index": 219,
+      "item_key": "a75e636a5c1e7c379def",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.53,
+      "labelled_at": "2026-12-19T08:38:16.677Z"
+    },
+    {
+      "presentation_index": 220,
+      "item_key": "877237534cb5305cb7da",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.018,
+      "labelled_at": "2026-12-19T08:38:26.697Z"
+    },
+    {
+      "presentation_index": 221,
+      "item_key": "bae53bcae6910c80a799",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.648,
+      "labelled_at": "2026-12-19T08:38:31.347Z"
+    },
+    {
+      "presentation_index": 222,
+      "item_key": "f9cf3f894319767e4a1b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.494,
+      "labelled_at": "2026-12-19T08:38:34.843Z"
+    },
+    {
+      "presentation_index": 223,
+      "item_key": "7d703acef3c6c342f5ee",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.536,
+      "labelled_at": "2026-12-19T08:38:44.381Z"
+    },
+    {
+      "presentation_index": 224,
+      "item_key": "321abc9db54846699a11",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.312,
+      "labelled_at": "2026-12-19T08:38:50.695Z"
+    },
+    {
+      "presentation_index": 225,
+      "item_key": "02122f1d35cc7162026f",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.323,
+      "labelled_at": "2026-12-19T08:38:58.018Z"
+    },
+    {
+      "presentation_index": 226,
+      "item_key": "a2698b55714ef7b3e969",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.367,
+      "labelled_at": "2026-12-19T08:39:00.388Z"
+    },
+    {
+      "presentation_index": 227,
+      "item_key": "ca0d82c594276ba52d25",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.503,
+      "labelled_at": "2026-12-19T08:39:02.893Z"
+    },
+    {
+      "presentation_index": 228,
+      "item_key": "91e001feb6082e66bb58",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.352,
+      "labelled_at": "2026-12-19T08:39:08.248Z"
+    },
+    {
+      "presentation_index": 229,
+      "item_key": "201e2b677251171b4d45",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.073,
+      "labelled_at": "2026-12-19T08:39:14.323Z"
+    },
+    {
+      "presentation_index": 230,
+      "item_key": "cff2e691181f6818da6b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.453,
+      "labelled_at": "2026-12-19T08:39:18.778Z"
+    },
+    {
+      "presentation_index": 231,
+      "item_key": "2ae53f2eb865927ba0a6",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.053,
+      "labelled_at": "2026-12-19T08:39:23.833Z"
+    },
+    {
+      "presentation_index": 232,
+      "item_key": "bbe1854abd90337360b2",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.563,
+      "labelled_at": "2026-12-19T08:39:32.399Z"
+    },
+    {
+      "presentation_index": 233,
+      "item_key": "a9d8bf1f28379c83f8ab",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 69.147,
+      "labelled_at": "2026-12-19T08:40:41.548Z"
+    },
+    {
+      "presentation_index": 234,
+      "item_key": "8b31ce212c8741e8b85d",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.75,
+      "labelled_at": "2026-12-19T08:40:45.299Z"
+    },
+    {
+      "presentation_index": 235,
+      "item_key": "819b1cfeb29855b50fc9",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.002,
+      "labelled_at": "2026-12-19T08:40:48.302Z"
+    },
+    {
+      "presentation_index": 236,
+      "item_key": "9e98bd9c3899cf94ff57",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.392,
+      "labelled_at": "2026-12-19T08:40:52.696Z"
+    },
+    {
+      "presentation_index": 237,
+      "item_key": "d40218700844b775e04d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.386,
+      "labelled_at": "2026-12-19T08:40:59.084Z"
+    },
+    {
+      "presentation_index": 238,
+      "item_key": "90be52924656eda25534",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.537,
+      "labelled_at": "2026-12-19T08:41:01.621Z"
+    },
+    {
+      "presentation_index": 239,
+      "item_key": "8d37289cb287d24afabe",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.988,
+      "labelled_at": "2026-12-19T08:41:08.612Z"
+    },
+    {
+      "presentation_index": 240,
+      "item_key": "98d84694bf37da4d8035",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.924,
+      "labelled_at": "2026-12-19T08:41:17.538Z"
+    },
+    {
+      "presentation_index": 241,
+      "item_key": "62be2d4403c1b8b97c27",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.911,
+      "labelled_at": "2026-12-19T08:41:24.452Z"
+    },
+    {
+      "presentation_index": 242,
+      "item_key": "b1d8ce1fd5b5af4969d4",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.667,
+      "labelled_at": "2026-12-19T08:41:33.122Z"
+    },
+    {
+      "presentation_index": 243,
+      "item_key": "c6873c7b655597d8fce4",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.064,
+      "labelled_at": "2026-12-19T08:41:37.187Z"
+    },
+    {
+      "presentation_index": 244,
+      "item_key": "44409d287dca19c0ae1f",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.008,
+      "labelled_at": "2026-12-19T08:41:45.197Z"
+    },
+    {
+      "presentation_index": 245,
+      "item_key": "b0e8eb0b9f1e5f02936d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.167,
+      "labelled_at": "2026-12-19T08:41:49.367Z"
+    },
+    {
+      "presentation_index": 246,
+      "item_key": "71842e643f9a463d8586",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.658,
+      "labelled_at": "2026-12-19T08:41:53.027Z"
+    },
+    {
+      "presentation_index": 247,
+      "item_key": "515928973271014bb595",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.417,
+      "labelled_at": "2026-12-19T08:41:55.445Z"
+    },
+    {
+      "presentation_index": 248,
+      "item_key": "ca6ef52b1fe333cc4706",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.906,
+      "labelled_at": "2026-12-19T08:42:00.353Z"
+    },
+    {
+      "presentation_index": 249,
+      "item_key": "04483b448d7275e1f709",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.478,
+      "labelled_at": "2026-12-19T08:42:04.833Z"
+    },
+    {
+      "presentation_index": 250,
+      "item_key": "065e50fb98328b3411bc",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.649,
+      "labelled_at": "2026-12-19T08:42:09.484Z"
+    },
+    {
+      "presentation_index": 251,
+      "item_key": "9a60e1e4cf538f32cba7",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.567,
+      "labelled_at": "2026-12-19T08:42:16.053Z"
+    },
+    {
+      "presentation_index": 252,
+      "item_key": "c3309ab8040da379aea4",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.603,
+      "labelled_at": "2026-12-19T08:42:20.658Z"
+    },
+    {
+      "presentation_index": 253,
+      "item_key": "fe9316bf64eda6a86321",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.577,
+      "labelled_at": "2026-12-19T08:42:23.238Z"
+    },
+    {
+      "presentation_index": 254,
+      "item_key": "edc697f80aa314c9c8ba",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.661,
+      "labelled_at": "2026-12-19T08:42:27.901Z"
+    },
+    {
+      "presentation_index": 255,
+      "item_key": "2d781794b0fe91fe3023",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.466,
+      "labelled_at": "2026-12-19T08:42:31.369Z"
+    },
+    {
+      "presentation_index": 256,
+      "item_key": "2f502d288a133a6532a8",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.197,
+      "labelled_at": "2026-12-19T08:42:35.568Z"
+    },
+    {
+      "presentation_index": 257,
+      "item_key": "46f5c45f0e8b309c193d",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.454,
+      "labelled_at": "2026-12-19T08:42:40.024Z"
+    },
+    {
+      "presentation_index": 258,
+      "item_key": "7b34d559a3d856e2e59c",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 21.735,
+      "labelled_at": "2026-12-19T08:43:01.761Z"
+    },
+    {
+      "presentation_index": 259,
+      "item_key": "f137b8314452eaa7caaf",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 18.805,
+      "labelled_at": "2026-12-19T08:43:20.568Z"
+    },
+    {
+      "presentation_index": 260,
+      "item_key": "c251a10007a58b21350e",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.9,
+      "labelled_at": "2026-12-19T08:43:27.469Z"
+    },
+    {
+      "presentation_index": 261,
+      "item_key": "ca69a3b2197a32bc24ee",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.034,
+      "labelled_at": "2026-12-19T08:43:31.505Z"
+    },
+    {
+      "presentation_index": 262,
+      "item_key": "5fb6400eeda1d54dd0ae",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.063,
+      "labelled_at": "2026-12-19T08:43:35.570Z"
+    },
+    {
+      "presentation_index": 263,
+      "item_key": "36d546870525dae047d5",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.017,
+      "labelled_at": "2026-12-19T08:43:39.590Z"
+    },
+    {
+      "presentation_index": 264,
+      "item_key": "4538b290d1723bb3fe63",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.444,
+      "labelled_at": "2026-12-19T08:43:45.035Z"
+    },
+    {
+      "presentation_index": 265,
+      "item_key": "f7ea6b423a80c0e8a30c",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 12.524,
+      "labelled_at": "2026-12-19T08:43:57.561Z"
+    },
+    {
+      "presentation_index": 266,
+      "item_key": "a5be77032e61b4a5194b",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.097,
+      "labelled_at": "2026-12-19T08:44:02.661Z"
+    },
+    {
+      "presentation_index": 267,
+      "item_key": "0e7a27f3cb3e457af4f0",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.796,
+      "labelled_at": "2026-12-19T08:44:06.459Z"
+    },
+    {
+      "presentation_index": 268,
+      "item_key": "95a910e3b0dad93fbd86",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.022,
+      "labelled_at": "2026-12-19T08:44:11.481Z"
+    },
+    {
+      "presentation_index": 269,
+      "item_key": "6334a3aded8a4095bedb",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.058,
+      "labelled_at": "2026-12-19T08:44:14.542Z"
+    },
+    {
+      "presentation_index": 270,
+      "item_key": "5a9190170ba98f27ea1e",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.023,
+      "labelled_at": "2026-12-19T08:44:25.566Z"
+    },
+    {
+      "presentation_index": 271,
+      "item_key": "81531942ad534d305774",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.633,
+      "labelled_at": "2026-12-19T08:44:33.201Z"
+    },
+    {
+      "presentation_index": 272,
+      "item_key": "3573991837830626f0a1",
+      "purpose": "grounding",
+      "label": "contradicted",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.932,
+      "labelled_at": "2026-12-19T08:44:38.135Z"
+    },
+    {
+      "presentation_index": 273,
+      "item_key": "f949b2106c22b192b9e0",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.863,
+      "labelled_at": "2026-12-19T08:44:41.000Z"
+    },
+    {
+      "presentation_index": 274,
+      "item_key": "fe3192acfed1c8de1e03",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.992,
+      "labelled_at": "2026-12-19T08:44:42.994Z"
+    },
+    {
+      "presentation_index": 275,
+      "item_key": "2a035a4017ab70703d31",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.138,
+      "labelled_at": "2026-12-19T08:44:47.134Z"
+    },
+    {
+      "presentation_index": 276,
+      "item_key": "adf387ae96e553437307",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.901,
+      "labelled_at": "2026-12-19T08:44:51.035Z"
+    },
+    {
+      "presentation_index": 277,
+      "item_key": "17482bfa81c890719a3d",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.941,
+      "labelled_at": "2026-12-19T08:44:57.978Z"
+    },
+    {
+      "presentation_index": 278,
+      "item_key": "376e055638cb120bd528",
+      "purpose": "grounding",
+      "label": "not_enough_evidence",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.054,
+      "labelled_at": "2026-12-19T08:45:00.033Z"
+    },
+    {
+      "presentation_index": 279,
+      "item_key": "0e381657d1892acb8346",
+      "purpose": "grounding",
+      "label": "supported",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.684,
+      "labelled_at": "2026-12-19T08:45:09.020Z"
+    },
+    {
+      "presentation_index": 280,
+      "item_key": "08c74b63bf19783bc929",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 70.513,
+      "labelled_at": "2026-12-19T10:31:29.070Z"
+    },
+    {
+      "presentation_index": 281,
+      "item_key": "93659d05fdc77d9394a4",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 33.345,
+      "labelled_at": "2026-12-19T08:46:23.484Z"
+    },
+    {
+      "presentation_index": 282,
+      "item_key": "429bda27b8316b5db0e9",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 21.705,
+      "labelled_at": "2026-12-19T10:31:54.278Z"
+    },
+    {
+      "presentation_index": 283,
+      "item_key": "8cc65e224a7fe27cc05d",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 461.003,
+      "labelled_at": "2026-12-19T10:39:06.159Z"
+    },
+    {
+      "presentation_index": 284,
+      "item_key": "cdea55cca92f43dd4d64",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 33.669,
+      "labelled_at": "2026-12-19T10:39:14.461Z"
+    },
+    {
+      "presentation_index": 285,
+      "item_key": "a9e3b670978ee65ccad0",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3487.404,
+      "labelled_at": "2026-12-19T10:39:41.582Z"
+    },
+    {
+      "presentation_index": 286,
+      "item_key": "0f986ae25f3bd68e0ae8",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.298,
+      "labelled_at": "2026-12-19T10:39:47.883Z"
+    },
+    {
+      "presentation_index": 287,
+      "item_key": "86ab97e358ec860530da",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.151,
+      "labelled_at": "2026-12-19T10:39:58.036Z"
+    },
+    {
+      "presentation_index": 288,
+      "item_key": "fe90294ef3baf4c0b052",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 164.611,
+      "labelled_at": "2026-12-19T10:42:59.758Z"
+    },
+    {
+      "presentation_index": 289,
+      "item_key": "93a36e4f2cbd3ffa215a",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 204.583,
+      "labelled_at": "2026-12-19T10:46:07.238Z"
+    },
+    {
+      "presentation_index": 290,
+      "item_key": "2be55833c980174e946f",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 15.462,
+      "labelled_at": "2026-12-19T10:46:22.703Z"
+    },
+    {
+      "presentation_index": 291,
+      "item_key": "8bcc035d1600663d16fe",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.687,
+      "labelled_at": "2026-12-19T10:46:27.392Z"
+    },
+    {
+      "presentation_index": 292,
+      "item_key": "01fbe53ebb38fcc57d72",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.169,
+      "labelled_at": "2026-12-19T10:46:31.563Z"
+    },
+    {
+      "presentation_index": 293,
+      "item_key": "ee3b934402b7e27ecb04",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.241,
+      "labelled_at": "2026-12-19T10:46:35.806Z"
+    },
+    {
+      "presentation_index": 294,
+      "item_key": "df772d9434af6702ced0",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.475,
+      "labelled_at": "2026-12-19T10:46:46.284Z"
+    },
+    {
+      "presentation_index": 295,
+      "item_key": "d1216dba5c97bb405c6f",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 189.252,
+      "labelled_at": "2026-12-19T10:49:55.538Z"
+    },
+    {
+      "presentation_index": 296,
+      "item_key": "3c9e48cd660e67baa008",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 26.206,
+      "labelled_at": "2026-12-19T10:50:21.747Z"
+    },
+    {
+      "presentation_index": 297,
+      "item_key": "6c9265af9329dedee48c",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.306,
+      "labelled_at": "2026-12-19T10:50:25.056Z"
+    },
+    {
+      "presentation_index": 298,
+      "item_key": "1404547d77c14008948b",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.061,
+      "labelled_at": "2026-12-19T10:50:35.119Z"
+    },
+    {
+      "presentation_index": 299,
+      "item_key": "c96e5671b2193c880f97",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.284,
+      "labelled_at": "2026-12-19T10:50:41.406Z"
+    },
+    {
+      "presentation_index": 300,
+      "item_key": "f814492d104938a6f66a",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.341,
+      "labelled_at": "2026-12-19T10:50:47.750Z"
+    },
+    {
+      "presentation_index": 301,
+      "item_key": "345768f088c230c38b98",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 12.445,
+      "labelled_at": "2026-12-19T10:51:00.198Z"
+    },
+    {
+      "presentation_index": 302,
+      "item_key": "2f35ad75be45711bc316",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.132,
+      "labelled_at": "2026-12-19T10:51:09.333Z"
+    },
+    {
+      "presentation_index": 303,
+      "item_key": "10029ad4be2548b639ae",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 49.725,
+      "labelled_at": "2026-12-19T10:51:59.061Z"
+    },
+    {
+      "presentation_index": 304,
+      "item_key": "e1b3cfd5fd6dfae81b44",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.419,
+      "labelled_at": "2026-12-19T10:52:09.482Z"
+    },
+    {
+      "presentation_index": 305,
+      "item_key": "04dd700a06e3a89f6c11",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.299,
+      "labelled_at": "2026-12-19T10:52:15.784Z"
+    },
+    {
+      "presentation_index": 306,
+      "item_key": "9e0bb0c99115ccbdf878",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.811,
+      "labelled_at": "2026-12-19T10:52:20.599Z"
+    },
+    {
+      "presentation_index": 307,
+      "item_key": "48578bc3cdf535858229",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.271,
+      "labelled_at": "2026-12-19T10:52:24.873Z"
+    },
+    {
+      "presentation_index": 308,
+      "item_key": "d56b5c61edde0a57b819",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.414,
+      "labelled_at": "2026-12-19T10:52:36.290Z"
+    },
+    {
+      "presentation_index": 309,
+      "item_key": "968f24ace8105d9c4161",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.07,
+      "labelled_at": "2026-12-19T10:52:45.363Z"
+    },
+    {
+      "presentation_index": 310,
+      "item_key": "2256e3bb69aa42c85387",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.541,
+      "labelled_at": "2026-12-19T10:52:49.908Z"
+    },
+    {
+      "presentation_index": 311,
+      "item_key": "6cf7b18289199e442675",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 8.312,
+      "labelled_at": "2026-12-19T10:52:58.222Z"
+    },
+    {
+      "presentation_index": 312,
+      "item_key": "b21db0208d307d0a1570",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.947,
+      "labelled_at": "2026-12-19T10:53:09.171Z"
+    },
+    {
+      "presentation_index": 313,
+      "item_key": "3e94b9bf60d5366951d1",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.609,
+      "labelled_at": "2026-12-19T10:53:15.783Z"
+    },
+    {
+      "presentation_index": 314,
+      "item_key": "5f661fb6478e8ef3fe15",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.133,
+      "labelled_at": "2026-12-19T10:53:18.919Z"
+    },
+    {
+      "presentation_index": 315,
+      "item_key": "86213bb426218a165d57",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.813,
+      "labelled_at": "2026-12-19T10:53:23.735Z"
+    },
+    {
+      "presentation_index": 316,
+      "item_key": "4c000123d0d585e63696",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.576,
+      "labelled_at": "2026-12-19T10:53:35.253Z"
+    },
+    {
+      "presentation_index": 317,
+      "item_key": "e2dc616679eea3cb6678",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 43.343,
+      "labelled_at": "2026-12-19T10:54:14.661Z"
+    },
+    {
+      "presentation_index": 318,
+      "item_key": "16733002f68b522b925c",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.633,
+      "labelled_at": "2026-12-19T10:54:19.298Z"
+    },
+    {
+      "presentation_index": 319,
+      "item_key": "e93946fd54f40209c19a",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.46,
+      "labelled_at": "2026-12-19T10:54:24.760Z"
+    },
+    {
+      "presentation_index": 320,
+      "item_key": "a7945e5c3a00c5a0d0ad",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.253,
+      "labelled_at": "2026-12-19T10:54:32.016Z"
+    },
+    {
+      "presentation_index": 321,
+      "item_key": "55af869eb3ab3370c8e5",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.737,
+      "labelled_at": "2026-12-19T10:54:36.756Z"
+    },
+    {
+      "presentation_index": 322,
+      "item_key": "021e64d1aed2f1edcd29",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.527,
+      "labelled_at": "2026-12-19T10:54:41.285Z"
+    },
+    {
+      "presentation_index": 323,
+      "item_key": "75157b2a3e37317dd6dd",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.395,
+      "labelled_at": "2026-12-19T10:54:46.682Z"
+    },
+    {
+      "presentation_index": 324,
+      "item_key": "05301b72160d2cd7aed4",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.788,
+      "labelled_at": "2026-12-19T10:54:57.471Z"
+    },
+    {
+      "presentation_index": 325,
+      "item_key": "239c20bc2bdfd6a296d6",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.882,
+      "labelled_at": "2026-12-19T10:55:01.357Z"
+    },
+    {
+      "presentation_index": 326,
+      "item_key": "481be841c362ead0603f",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 25.048,
+      "labelled_at": "2026-12-19T10:55:26.407Z"
+    },
+    {
+      "presentation_index": 327,
+      "item_key": "83ae8a045cef79d14dcd",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.918,
+      "labelled_at": "2026-12-19T10:55:28.327Z"
+    },
+    {
+      "presentation_index": 328,
+      "item_key": "31de70c0b5e916ccbd40",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.436,
+      "labelled_at": "2026-12-19T10:55:29.766Z"
+    },
+    {
+      "presentation_index": 329,
+      "item_key": "ed0e14dadc53f001642f",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.601,
+      "labelled_at": "2026-12-19T10:55:36.369Z"
+    },
+    {
+      "presentation_index": 330,
+      "item_key": "a80390b1db2a098a5179",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.431,
+      "labelled_at": "2026-12-19T10:55:39.802Z"
+    },
+    {
+      "presentation_index": 331,
+      "item_key": "ab51de96499babd65bc3",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 13.511,
+      "labelled_at": "2026-12-19T10:55:53.316Z"
+    },
+    {
+      "presentation_index": 332,
+      "item_key": "2850e348a2d8b2900cd3",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.602,
+      "labelled_at": "2026-12-19T10:56:03.921Z"
+    },
+    {
+      "presentation_index": 333,
+      "item_key": "e28382c904d38b9c6a65",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.412,
+      "labelled_at": "2026-12-19T10:56:06.336Z"
+    },
+    {
+      "presentation_index": 334,
+      "item_key": "8c777f6d60cec85c2fed",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.443,
+      "labelled_at": "2026-12-19T10:56:08.782Z"
+    },
+    {
+      "presentation_index": 335,
+      "item_key": "16df779bf61a9bef64e6",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.187,
+      "labelled_at": "2026-12-19T10:56:13.972Z"
+    },
+    {
+      "presentation_index": 336,
+      "item_key": "2eb5a6d20b749f377655",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.548,
+      "labelled_at": "2026-12-19T10:56:25.523Z"
+    },
+    {
+      "presentation_index": 337,
+      "item_key": "31d0c084dd807f5317fe",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.882,
+      "labelled_at": "2026-12-19T10:56:29.409Z"
+    },
+    {
+      "presentation_index": 338,
+      "item_key": "0919dda227dc7c06205f",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.136,
+      "labelled_at": "2026-12-19T10:56:33.548Z"
+    },
+    {
+      "presentation_index": 339,
+      "item_key": "68aa9574ac5e9c7095aa",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.606,
+      "labelled_at": "2026-12-19T10:56:36.157Z"
+    },
+    {
+      "presentation_index": 340,
+      "item_key": "db37529ac59de96955d3",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.551,
+      "labelled_at": "2026-12-19T10:56:42.712Z"
+    },
+    {
+      "presentation_index": 341,
+      "item_key": "f33d32d664833707b444",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.609,
+      "labelled_at": "2026-12-19T10:56:48.323Z"
+    },
+    {
+      "presentation_index": 342,
+      "item_key": "5246af1c06cec5e96c3e",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.58,
+      "labelled_at": "2026-12-19T10:56:51.907Z"
+    },
+    {
+      "presentation_index": 343,
+      "item_key": "8cc65e224a7fe27cc05d",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.467,
+      "labelled_at": "2026-12-19T10:56:59.377Z"
+    },
+    {
+      "presentation_index": 344,
+      "item_key": "aed25b6809e816c275c4",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.428,
+      "labelled_at": "2026-12-19T10:57:01.808Z"
+    },
+    {
+      "presentation_index": 345,
+      "item_key": "051d7c40d7fb3fddad30",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.572,
+      "labelled_at": "2026-12-19T10:57:06.382Z"
+    },
+    {
+      "presentation_index": 346,
+      "item_key": "478bd324fb6258c1f7f3",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.092,
+      "labelled_at": "2026-12-19T10:57:10.476Z"
+    },
+    {
+      "presentation_index": 347,
+      "item_key": "a2768674d349b4afaca2",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.676,
+      "labelled_at": "2026-12-19T10:57:14.154Z"
+    },
+    {
+      "presentation_index": 348,
+      "item_key": "df772d9434af6702ced0",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.491,
+      "labelled_at": "2026-12-19T10:57:17.648Z"
+    },
+    {
+      "presentation_index": 349,
+      "item_key": "3c6de5ab7a24a18f89c1",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 37.514,
+      "labelled_at": "2026-12-19T10:57:55.164Z"
+    },
+    {
+      "presentation_index": 350,
+      "item_key": "75bddd786d1ee915f0bc",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.033,
+      "labelled_at": "2026-12-19T10:57:59.200Z"
+    },
+    {
+      "presentation_index": 351,
+      "item_key": "566715e98c5fba16969e",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.966,
+      "labelled_at": "2026-12-19T10:58:02.169Z"
+    },
+    {
+      "presentation_index": 352,
+      "item_key": "a2bc25618466a72386b1",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.132,
+      "labelled_at": "2026-12-19T10:58:05.304Z"
+    },
+    {
+      "presentation_index": 353,
+      "item_key": "de06aa13d7438d250620",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.256,
+      "labelled_at": "2026-12-19T10:58:06.563Z"
+    },
+    {
+      "presentation_index": 354,
+      "item_key": "65c296ff7ea5e41d31c1",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.884,
+      "labelled_at": "2026-12-19T10:58:10.450Z"
+    },
+    {
+      "presentation_index": 355,
+      "item_key": "0f986ae25f3bd68e0ae8",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 0.988,
+      "labelled_at": "2026-12-19T10:58:11.440Z"
+    },
+    {
+      "presentation_index": 356,
+      "item_key": "5e6c67e76878abbf3e5d",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.706,
+      "labelled_at": "2026-12-19T10:58:15.148Z"
+    },
+    {
+      "presentation_index": 357,
+      "item_key": "eb05ae15cf318dad393b",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.147,
+      "labelled_at": "2026-12-19T10:58:19.298Z"
+    },
+    {
+      "presentation_index": 358,
+      "item_key": "9d78d6056ab279a41b92",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.365,
+      "labelled_at": "2026-12-19T10:58:23.665Z"
+    },
+    {
+      "presentation_index": 359,
+      "item_key": "0a9f45efb909f48aa046",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 9.041,
+      "labelled_at": "2026-12-19T10:58:32.709Z"
+    },
+    {
+      "presentation_index": 360,
+      "item_key": "0d48627ca5c21509f0d7",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.209,
+      "labelled_at": "2026-12-19T10:58:35.919Z"
+    },
+    {
+      "presentation_index": 361,
+      "item_key": "498e42c8f374a0b701e7",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.037,
+      "labelled_at": "2026-12-19T10:58:40.959Z"
+    },
+    {
+      "presentation_index": 362,
+      "item_key": "373275d827ada3c1faac",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.347,
+      "labelled_at": "2026-12-19T10:58:45.309Z"
+    },
+    {
+      "presentation_index": 363,
+      "item_key": "efd5071bd33513c9fbb6",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.533,
+      "labelled_at": "2026-12-19T10:58:50.845Z"
+    },
+    {
+      "presentation_index": 364,
+      "item_key": "98d14a1d49a631840cad",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.067,
+      "labelled_at": "2026-12-19T10:58:52.915Z"
+    },
+    {
+      "presentation_index": 365,
+      "item_key": "e4043895c7bc4d8e41ea",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.316,
+      "labelled_at": "2026-12-19T10:58:54.234Z"
+    },
+    {
+      "presentation_index": 366,
+      "item_key": "7b8bc235569e4763c424",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.939,
+      "labelled_at": "2026-12-19T10:58:57.174Z"
+    },
+    {
+      "presentation_index": 367,
+      "item_key": "de084fe9c9378de94e9b",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.268,
+      "labelled_at": "2026-12-19T10:59:00.445Z"
+    },
+    {
+      "presentation_index": 368,
+      "item_key": "48578bc3cdf535858229",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.321,
+      "labelled_at": "2026-12-19T10:59:02.770Z"
+    },
+    {
+      "presentation_index": 369,
+      "item_key": "3ceffa505ae522d88248",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.812,
+      "labelled_at": "2026-12-19T10:59:04.585Z"
+    },
+    {
+      "presentation_index": 370,
+      "item_key": "76a4ee8802b8c735eaf0",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.087,
+      "labelled_at": "2026-12-19T10:59:07.675Z"
+    },
+    {
+      "presentation_index": 371,
+      "item_key": "cb21063b08085008576b",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.663,
+      "labelled_at": "2026-12-19T10:59:12.341Z"
+    },
+    {
+      "presentation_index": 372,
+      "item_key": "de389aae3273a1fe3414",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.946,
+      "labelled_at": "2026-12-19T10:59:17.290Z"
+    },
+    {
+      "presentation_index": 373,
+      "item_key": "f1899a5e8edb19c177d9",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.402,
+      "labelled_at": "2026-12-19T10:59:23.695Z"
+    },
+    {
+      "presentation_index": 374,
+      "item_key": "8c6c4e7e1af8001f665f",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.718,
+      "labelled_at": "2026-12-19T10:59:27.416Z"
+    },
+    {
+      "presentation_index": 375,
+      "item_key": "dada391ab4bb2edeeb79",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.577,
+      "labelled_at": "2026-12-19T10:59:29.996Z"
+    },
+    {
+      "presentation_index": 376,
+      "item_key": "387f303ba13dc51016c3",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.592,
+      "labelled_at": "2026-12-19T10:59:32.591Z"
+    },
+    {
+      "presentation_index": 377,
+      "item_key": "c7bd0bcc41021fcffeb1",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.441,
+      "labelled_at": "2026-12-19T10:59:35.035Z"
+    },
+    {
+      "presentation_index": 378,
+      "item_key": "36bb654962fe5cb46f99",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.939,
+      "labelled_at": "2026-12-19T10:59:37.975Z"
+    },
+    {
+      "presentation_index": 379,
+      "item_key": "5e2a967887287ea2f772",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.847,
+      "labelled_at": "2026-12-19T10:59:40.825Z"
+    },
+    {
+      "presentation_index": 380,
+      "item_key": "3b905d835738a74e8c85",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.595,
+      "labelled_at": "2026-12-19T10:59:52.421Z"
+    },
+    {
+      "presentation_index": 381,
+      "item_key": "e1b3cfd5fd6dfae81b44",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 27.389,
+      "labelled_at": "2026-12-19T11:00:19.814Z"
+    },
+    {
+      "presentation_index": 382,
+      "item_key": "20b2717975fc23368f66",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.756,
+      "labelled_at": "2026-12-19T11:00:22.572Z"
+    },
+    {
+      "presentation_index": 383,
+      "item_key": "4f11159d1f6dae4c9219",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 21.596,
+      "labelled_at": "2026-12-19T11:00:44.172Z"
+    },
+    {
+      "presentation_index": 384,
+      "item_key": "10cd9b6d0ded6de478e9",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.562,
+      "labelled_at": "2026-12-19T11:00:46.737Z"
+    },
+    {
+      "presentation_index": 385,
+      "item_key": "76608341f1415014ad88",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.026,
+      "labelled_at": "2026-12-19T11:00:49.766Z"
+    },
+    {
+      "presentation_index": 386,
+      "item_key": "a2b29b71a3dc85c4805b",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.055,
+      "labelled_at": "2026-12-19T11:00:51.824Z"
+    },
+    {
+      "presentation_index": 387,
+      "item_key": "68ef75fc023939ab0a24",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.4,
+      "labelled_at": "2026-12-19T11:00:55.227Z"
+    },
+    {
+      "presentation_index": 388,
+      "item_key": "a652a61479fbef59e6a1",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.202,
+      "labelled_at": "2026-12-19T11:00:57.432Z"
+    },
+    {
+      "presentation_index": 389,
+      "item_key": "adc5b821e1614d2e5e62",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.498,
+      "labelled_at": "2026-12-19T11:01:04.933Z"
+    },
+    {
+      "presentation_index": 390,
+      "item_key": "bc454ada7f7ce70ead09",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 10.259,
+      "labelled_at": "2026-12-19T11:01:15.195Z"
+    },
+    {
+      "presentation_index": 391,
+      "item_key": "345768f088c230c38b98",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.905,
+      "labelled_at": "2026-12-19T11:01:18.103Z"
+    },
+    {
+      "presentation_index": 392,
+      "item_key": "f9cd87f66c045fa3a8ce",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.556,
+      "labelled_at": "2026-12-19T11:01:22.662Z"
+    },
+    {
+      "presentation_index": 393,
+      "item_key": "9471fd1750bc8a581a04",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.788,
+      "labelled_at": "2026-12-19T11:01:25.453Z"
+    },
+    {
+      "presentation_index": 394,
+      "item_key": "58bd9a62e03f6b95d50d",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.77,
+      "labelled_at": "2026-12-19T11:01:27.226Z"
+    },
+    {
+      "presentation_index": 395,
+      "item_key": "d0aebe56d0f728d1d112",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.634,
+      "labelled_at": "2026-12-19T11:01:29.863Z"
+    },
+    {
+      "presentation_index": 396,
+      "item_key": "56025b27294763e8157d",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.008,
+      "labelled_at": "2026-12-19T11:01:34.874Z"
+    },
+    {
+      "presentation_index": 397,
+      "item_key": "e93946fd54f40209c19a",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.327,
+      "labelled_at": "2026-12-19T11:01:38.203Z"
+    },
+    {
+      "presentation_index": 398,
+      "item_key": "46f1f5f6101de19a3cb2",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 5.201,
+      "labelled_at": "2026-12-19T11:01:43.408Z"
+    },
+    {
+      "presentation_index": 399,
+      "item_key": "2f35ad75be45711bc316",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.572,
+      "labelled_at": "2026-12-19T11:01:44.982Z"
+    },
+    {
+      "presentation_index": 400,
+      "item_key": "9ac9d47b26bc6718ead3",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.11,
+      "labelled_at": "2026-12-19T11:01:47.095Z"
+    },
+    {
+      "presentation_index": 401,
+      "item_key": "1ea2d13f11b02846f0bd",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.498,
+      "labelled_at": "2026-12-19T11:01:50.593Z"
+    },
+    {
+      "presentation_index": 402,
+      "item_key": "f8ebe60a2c1134e882eb",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.543,
+      "labelled_at": "2026-12-19T11:01:52.139Z"
+    },
+    {
+      "presentation_index": 403,
+      "item_key": "0919dda227dc7c06205f",
+      "purpose": "explainability",
+      "label": "2",
+      "flagged": false,
+      "note": "",
+      "seconds": 4.466,
+      "labelled_at": "2026-12-19T11:01:56.608Z"
+    },
+    {
+      "presentation_index": 404,
+      "item_key": "63323a41f0fab7677e5a",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 6.103,
+      "labelled_at": "2026-12-19T11:02:02.714Z"
+    },
+    {
+      "presentation_index": 405,
+      "item_key": "67dea6db3ac2c2bdc6c0",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 3.733,
+      "labelled_at": "2026-12-19T11:02:06.448Z"
+    },
+    {
+      "presentation_index": 406,
+      "item_key": "3c9e48cd660e67baa008",
+      "purpose": "explainability",
+      "label": "0",
+      "flagged": false,
+      "note": "",
+      "seconds": 1.827,
+      "labelled_at": "2026-12-19T11:02:08.278Z"
+    },
+    {
+      "presentation_index": 407,
+      "item_key": "5e0cc020aae978031e3e",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.4,
+      "labelled_at": "2026-12-19T11:02:10.681Z"
+    },
+    {
+      "presentation_index": 408,
+      "item_key": "31d0c084dd807f5317fe",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 7.524,
+      "labelled_at": "2026-12-19T11:02:18.208Z"
+    },
+    {
+      "presentation_index": 409,
+      "item_key": "991e8348c756429705d4",
+      "purpose": "explainability",
+      "label": "3",
+      "flagged": false,
+      "note": "",
+      "seconds": 2.401,
+      "labelled_at": "2026-12-19T11:02:20.612Z"
+    },
+    {
+      "presentation_index": 410,
+      "item_key": "75f2a789fd4d89b78a93",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 11.874,
+      "labelled_at": "2026-12-19T11:02:32.489Z"
+    },
+    {
+      "presentation_index": 411,
+      "item_key": "ed0e14dadc53f001642f",
+      "purpose": "explainability",
+      "label": "1",
+      "flagged": false,
+      "note": "",
+      "seconds": 19.99,
+      "labelled_at": "2026-12-19T11:02:50.029Z"
+    }
+  ]
+}

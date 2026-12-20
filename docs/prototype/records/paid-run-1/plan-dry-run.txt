@@ -1,0 +1,23 @@
+PAID RUN PLAN (dry run: nothing has been called)
+  mode: batch (Message Batches API, half the standard price)
+  models: agent=claude-opus-5-5, agent decision backend=jev, judge=claude (claude-opus-5-5)
+  cases: 40; judge items: 167; calibration items: 375; live latency sample: 5 cases
+  estimated cost: $14.11
+    agent classifiers (jev)            TypeSafe Jev jev-1.16.0: 88 calls, ~67,142 in + ~0 out tokens (free (Jev bills input only)), $0.0028
+    agent:ADVERSE_MEDIA                Anthropic claude-opus-5-5: 51 calls, ~29,333 in + ~76,500 out tokens (ASSUMED), $0.8237
+    agent:DECISION                     Anthropic claude-opus-5-5: 40 calls, ~39,553 in + ~60,000 out tokens (ASSUMED), $0.6791
+    agent:INTAKE                       Anthropic claude-opus-5-5: 40 calls, ~35,886 in + ~60,000 out tokens (ASSUMED), $0.6718
+    agent:classifier injection_screen  Anthropic claude-opus-5-5: 84 calls, ~124,236 in + ~126,000 out tokens (ASSUMED), $1.5085
+    agent:classifier media_relevance   Anthropic claude-opus-5-5: 3 calls, ~3,506 in + ~4,500 out tokens (ASSUMED), $0.0520
+    agent:classifier name_variant      Anthropic claude-opus-5-5: 1 calls, ~864 in + ~1,500 out tokens (ASSUMED), $0.0167
+    calibration (claude)               Anthropic claude-opus-5-5: 375 calls, ~441,931 in + ~562,500 out tokens (ASSUMED), $6.5089
+    judge (claude)                     Anthropic claude-opus-5-5: 167 calls, ~202,316 in + ~250,500 out tokens (ASSUMED), $2.9096
+    live latency sample (5 cases)      Anthropic claude-opus-5-5: 0 calls, ~0 in + ~0 out tokens (per-case mean of the agent estimate), $0.9386
+  how it was estimated:
+    - Input tokens: characters of each exact request JSON / 3 (no tokenizer offline). Requests are rendered by running the real pipeline, judge and calibration offline with stand-in answers (stub model, stub classifiers).
+    - Calls per case come from that offline run: the stand-in model makes one media search; a real model may make up to pipeline.media_max_tool_calls, so tool-loop turns may be higher.
+    - Output tokens per call: pipeline.llm.assumed_output_tokens_per_call = 1500 where marked ASSUMED (no paid sample has measured it yet); otherwise the measured mean from /Users/mathu/AIProjects/Agentz/.claude/worktrees/prototype-kyc-agent/runs/usage-profile.json.
+    - Prices: $4 in / $20 out per million tokens (pipeline.llm), times 0.5 for the Message Batches API.
+    - Jev: $0.042 per million input tokens; a cascade is counted as if every answer also went to Claude (upper bound).
+  cap: $20.00 (budgets.per_run_max_cost_usd, env AGENTZ_MAX_RUN_COST_USD): within the cap
+Dry run: nothing was called. Pass --paid to make these paid calls.

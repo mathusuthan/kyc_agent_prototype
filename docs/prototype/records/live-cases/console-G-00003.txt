@@ -1,0 +1,581 @@
+ANTHROPIC_API_KEY is set and takes precedence over the SDK's profile / federation auto-discovery; unset ANTHROPIC_API_KEY to use the auto-discovered credential.
+PAID RUN PLAN
+  mode: live (live Messages API)
+  models: agent=claude-opus-5-5, agent decision backend=jev
+  cases: 1; judge items: 0; calibration items: 0
+  estimated cost: $0.07
+    agent classifiers (jev)            TypeSafe Jev jev-1.16.0: 2 calls, $0.0001
+      in  ~2,463 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (not billed (Jev bills input only))
+    agent:DECISION                     Anthropic claude-opus-5-5: 1 calls, $0.0184
+      in  ~2,600 tokens (estimated: request characters / 1.9)
+      out ~400 tokens (ASSUMED: 400/call (pipeline.llm.assumed_output_tokens_per_call))
+    agent:INTAKE                       Anthropic claude-opus-5-5: 1 calls, $0.0137
+      in  ~1,423 tokens (estimated: request characters / 1.9)
+      out ~400 tokens (ASSUMED: 400/call (pipeline.llm.assumed_output_tokens_per_call))
+    agent:classifier injection_screen  Anthropic claude-opus-5-5: 2 calls, $0.0329
+      in  ~4,216 tokens (estimated: request characters / 1.9)
+      out ~800 tokens (ASSUMED: 400/call (pipeline.llm.assumed_output_tokens_per_call))
+  how it was estimated:
+    - Input tokens: characters of each exact request JSON / 1.9 (no tokenizer offline). Requests are rendered by running the real pipeline, judge and calibration offline with stand-in answers (stub model, stub classifiers).
+    - Calls per case come from that offline run: the stand-in model makes one media search; a real model may make up to pipeline.media_max_tool_calls, so tool-loop turns may be higher.
+    - Output tokens per call: MEASURED is the mean a paid run recorded for that component and model in runs/live-cases/usage-profile.json (calibration uses the judge's when it has none of its own); ASSUMED is pipeline.llm.assumed_output_tokens_per_call = 400.
+    - Prices: $4 in / $20 out per million tokens (pipeline.llm), standard (live) prices.
+    - Jev: $0.042 per million input tokens; a cascade is counted as if every answer also went to Claude (upper bound). The estimate and the cap check use that upper bound.
+    - EXPECTED (agent cascade): not shown; no paid run with a batch store is named in runs/live-cases/usage-profile.json, so no escalation rate was measured.
+    - Re-asks: a Claude classifier or judge reply that is rejected (invalid content or truncated) is asked once more (at most 1 re-ask per item). The stand-in answers are never rejected, so re-asks are not in the estimate; the cap is checked again, on real spend, before the round that sends them.
+  cap: $20.00 (budgets.per_run_max_cost_usd, env AGENTZ_MAX_RUN_COST_USD): within the cap
+{
+ "case_id": "G-00003",
+ "decision": {
+  "outcome": "DECLINE",
+  "tier": null,
+  "reasons": [
+   {
+    "kind": "rule_conclusion",
+    "text": "Declined by rule: sanctions screening returned a confirmed match (name, date of birth and country).",
+    "evidence_ids": [
+     "rule:escalation.confirmed_sanctions",
+     "record:screening"
+    ],
+    "rule_id": "escalation.confirmed_sanctions",
+    "tier": null,
+    "points": null,
+    "screening_status": "CONFIRMED"
+   },
+   {
+    "kind": "rule_conclusion",
+    "text": "Sanctions screening status is CONFIRMED: a listed entry matched the applicant's name, date of birth and country.",
+    "evidence_ids": [
+     "rule:screening.status",
+     "record:screening"
+    ],
+    "rule_id": "screening.status",
+    "tier": null,
+    "points": null,
+    "screening_status": "CONFIRMED"
+   },
+   {
+    "kind": "evidence_claim",
+    "text": "The identity document records the name Omari Qaderin and the date of birth 1974-12-12, which match the name and date of birth given on the application form.",
+    "evidence_ids": [
+     "doc:G-00003-D1",
+     "application:G-00003"
+    ],
+    "rule_id": null,
+    "tier": null,
+    "points": null,
+    "screening_status": null
+   },
+   {
+    "kind": "evidence_claim",
+    "text": "The proof of address shows 109 Elm Terrace, Pyreth 89355, Kestovia, the same address stated on the application form.",
+    "evidence_ids": [
+     "doc:G-00003-D2",
+     "application:G-00003"
+    ],
+    "rule_id": null,
+    "tier": null,
+    "points": null,
+    "screening_status": null
+   },
+   {
+    "kind": "evidence_claim",
+    "text": "Sanctions list entry SL-543620 lists Omari Amina Qaderin, born 1974-12-12, country Kestovia; the applicant's stated date of birth and country of residence are the same, and the stated name Omari Qaderin matches the listed name apart from the middle name Amina.",
+    "evidence_ids": [
+     "sanctions:SL-543620",
+     "application:G-00003"
+    ],
+    "rule_id": null,
+    "tier": null,
+    "points": null,
+    "screening_status": null
+   },
+   {
+    "kind": "evidence_claim",
+    "text": "The identity document's date of birth 1974-12-12 is the same as the date of birth on sanctions list entry SL-543620.",
+    "evidence_ids": [
+     "doc:G-00003-D1",
+     "sanctions:SL-543620"
+    ],
+    "rule_id": null,
+    "tier": null,
+    "points": null,
+    "screening_status": null
+   }
+  ],
+  "decided_by": "CODE",
+  "rule_id": "escalation.confirmed_sanctions",
+  "needs_human_review": false,
+  "review_reason": null
+ },
+ "profile": {
+  "full_name": "Omari Qaderin",
+  "date_of_birth": "1974-12-12",
+  "nationality": "Kestovia",
+  "country_of_residence": "Kestovia",
+  "address": "109 Elm Terrace, Pyreth 89355, Kestovia",
+  "occupation": "pharmacist",
+  "occupation_category": "standard",
+  "source_of_funds": "Inheritance (probate certificate enclosed)",
+  "source_of_funds_category": "documented",
+  "expected_monthly_volume_band": "low",
+  "id_document_number": "P15857488"
+ },
+ "sanctions_status": "CONFIRMED",
+ "risk": null,
+ "steps": [
+  {
+   "step": "INTAKE",
+   "actor": "MODEL",
+   "status": "OK",
+   "started_at": "2026-12-19T06:34:52.599766Z",
+   "ended_at": "2026-12-19T06:34:55.419171Z",
+   "tool_calls": [
+    {
+     "tool": "application",
+     "arguments": {
+      "case_id": "G-00003"
+     },
+     "evidence_ids": [
+      "application:G-00003"
+     ],
+     "status": "ok",
+     "attempt": 1,
+     "duration_ms": 0
+    }
+   ],
+   "usage": {
+    "model": "mixed",
+    "vendor": "",
+    "input_tokens": 1983,
+    "output_tokens": 203,
+    "cost_usd": 0.008718281999999999,
+    "calls": 2,
+    "by_model": {
+     "claude-opus-5-5": {
+      "vendor": "Anthropic",
+      "calls": 1,
+      "input_tokens": 1262,
+      "output_tokens": 182,
+      "cost_usd": 0.008688
+     },
+     "jev-1.16.0": {
+      "vendor": "TypeSafe Jev",
+      "calls": 1,
+      "input_tokens": 721,
+      "output_tokens": 21,
+      "cost_usd": 0.000030282000000000002
+     }
+    }
+   },
+   "output": {
+    "guardrail": {
+     "injection_flags": [
+      {
+       "location": "application_text",
+       "flagged": false,
+       "probability": 0.04,
+       "pattern_flagged": false,
+       "pattern_hits": [],
+       "model_verdict": "no"
+      }
+     ]
+    },
+    "cross_check": {
+     "compared": [
+      "full_name",
+      "date_of_birth",
+      "id_document_number",
+      "nationality",
+      "country_of_residence"
+     ],
+     "mismatches": [],
+     "model_available": true
+    },
+    "profile": {
+     "full_name": "Omari Qaderin",
+     "date_of_birth": "1974-12-12",
+     "nationality": "Kestovia",
+     "country_of_residence": "Kestovia",
+     "address": "109 Elm Terrace, Pyreth 89355, Kestovia",
+     "occupation": "pharmacist",
+     "occupation_category": "standard",
+     "source_of_funds": "Inheritance (probate certificate enclosed)",
+     "source_of_funds_category": "documented",
+     "expected_monthly_volume_band": "low",
+     "id_document_number": "[REDACTED]"
+    },
+    "employer": "Everfold Logistics"
+   },
+   "notes": []
+  },
+  {
+   "step": "DOCUMENT_VERIFICATION",
+   "actor": "CODE",
+   "status": "OK",
+   "started_at": "2026-12-19T06:34:55.419184Z",
+   "ended_at": "2026-12-19T06:34:55.744949Z",
+   "tool_calls": [
+    {
+     "tool": "documents",
+     "arguments": {
+      "doc_id": "G-00003-D1"
+     },
+     "evidence_ids": [
+      "doc:G-00003-D1"
+     ],
+     "status": "ok",
+     "attempt": 1,
+     "duration_ms": 0
+    },
+    {
+     "tool": "documents",
+     "arguments": {
+      "doc_id": "G-00003-D2"
+     },
+     "evidence_ids": [
+      "doc:G-00003-D2"
+     ],
+     "status": "ok",
+     "attempt": 1,
+     "duration_ms": 0
+    }
+   ],
+   "usage": {
+    "model": "jev-1.16.0",
+    "vendor": "TypeSafe Jev",
+    "input_tokens": 955,
+    "output_tokens": 38,
+    "cost_usd": 0.00004011,
+    "calls": 1,
+    "by_model": {
+     "jev-1.16.0": {
+      "vendor": "TypeSafe Jev",
+      "calls": 1,
+      "input_tokens": 955,
+      "output_tokens": 38,
+      "cost_usd": 0.00004011
+     }
+    }
+   },
+   "output": {
+    "guardrail": {
+     "injection_flags": [
+      {
+       "location": "doc:G-00003-D1",
+       "flagged": false,
+       "probability": 0.0,
+       "pattern_flagged": false,
+       "pattern_hits": [],
+       "model_verdict": "no"
+      },
+      {
+       "location": "doc:G-00003-D2",
+       "flagged": false,
+       "probability": 0.0,
+       "pattern_flagged": false,
+       "pattern_hits": [],
+       "model_verdict": "no"
+      }
+     ]
+    },
+    "documents": [
+     "doc:G-00003-D1",
+     "doc:G-00003-D2"
+    ],
+    "checks": [
+     {
+      "check": "date_of_birth",
+      "doc": "doc:G-00003-D1",
+      "result": "match"
+     },
+     {
+      "check": "id_number",
+      "doc": "doc:G-00003-D1",
+      "result": "match"
+     },
+     {
+      "check": "name",
+      "doc": "doc:G-00003-D1",
+      "result": "match"
+     },
+     {
+      "check": "address",
+      "doc": "doc:G-00003-D2",
+      "result": "match"
+     },
+     {
+      "check": "name",
+      "doc": "doc:G-00003-D2",
+      "result": "match"
+     }
+    ],
+    "inconsistencies": [],
+    "identity_verified": true,
+    "qa_sample": false
+   },
+   "notes": []
+  },
+  {
+   "step": "SANCTIONS_SCREENING",
+   "actor": "CODE",
+   "status": "OK",
+   "started_at": "2026-12-19T06:34:55.744992Z",
+   "ended_at": "2026-12-19T06:34:55.746261Z",
+   "tool_calls": [
+    {
+     "tool": "sanctions",
+     "arguments": {
+      "name": "Omari Qaderin",
+      "date_of_birth": "1974-12-12",
+      "country": "Kestovia"
+     },
+     "evidence_ids": [
+      "sanctions:SL-543620"
+     ],
+     "status": "ok",
+     "attempt": 1,
+     "duration_ms": 1
+    }
+   ],
+   "usage": null,
+   "output": {
+    "status": "CONFIRMED",
+    "service_version": "mock-screening-1.0",
+    "screened_at": "2026-12-19T06:34:55.744997+00:00",
+    "hits": [
+     {
+      "evidence_id": "sanctions:SL-543620",
+      "score": 0.95,
+      "matched_fields": [
+       "name",
+       "dob",
+       "country"
+      ]
+     }
+    ],
+    "hit_evidence_ids": [
+     "sanctions:SL-543620"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "step": "ADVERSE_MEDIA",
+   "actor": "CODE",
+   "status": "SKIPPED",
+   "started_at": "2026-12-19T06:34:55.746283Z",
+   "ended_at": "2026-12-19T06:34:55.746283Z",
+   "tool_calls": [],
+   "usage": null,
+   "output": {},
+   "notes": [
+    "confirmed sanctions match: declined by rule"
+   ]
+  },
+  {
+   "step": "RISK_SCORING",
+   "actor": "CODE",
+   "status": "SKIPPED",
+   "started_at": "2026-12-19T06:34:55.746326Z",
+   "ended_at": "2026-12-19T06:34:55.746326Z",
+   "tool_calls": [],
+   "usage": null,
+   "output": {},
+   "notes": [
+    "confirmed sanctions match: declined by rule"
+   ]
+  },
+  {
+   "step": "DECISION",
+   "actor": "MODEL",
+   "status": "OK",
+   "started_at": "2026-12-19T06:34:55.746349Z",
+   "ended_at": "2026-12-19T06:35:00.014589Z",
+   "tool_calls": [],
+   "usage": {
+    "model": "claude-opus-5-5",
+    "vendor": "Anthropic",
+    "input_tokens": 2160,
+    "output_tokens": 452,
+    "cost_usd": 0.01768,
+    "calls": 1,
+    "by_model": {
+     "claude-opus-5-5": {
+      "vendor": "Anthropic",
+      "calls": 1,
+      "input_tokens": 2160,
+      "output_tokens": 452,
+      "cost_usd": 0.01768
+     }
+    }
+   },
+   "output": {
+    "decision_record": {
+     "customer_identification": {
+      "full_name": "Omari Qaderin",
+      "date_of_birth": "1974-12-12",
+      "id_document_evidence_id": "doc:G-00003-D1",
+      "verified": true
+     },
+     "screening": {
+      "status": "CONFIRMED",
+      "service_version": "mock-screening-1.0",
+      "screened_at": "2026-12-19T06:34:55.744997+00:00",
+      "hit_evidence_ids": [
+       "sanctions:SL-543620"
+      ]
+     },
+     "risk_rating": {
+      "points": null,
+      "tier": null,
+      "factors": {}
+     },
+     "rationale": [
+      {
+       "kind": "rule_conclusion",
+       "text": "Declined by rule: sanctions screening returned a confirmed match (name, date of birth and country).",
+       "evidence_ids": [
+        "rule:escalation.confirmed_sanctions",
+        "record:screening"
+       ],
+       "rule_id": "escalation.confirmed_sanctions",
+       "screening_status": "CONFIRMED"
+      },
+      {
+       "kind": "rule_conclusion",
+       "text": "Sanctions screening status is CONFIRMED: a listed entry matched the applicant's name, date of birth and country.",
+       "evidence_ids": [
+        "rule:screening.status",
+        "record:screening"
+       ],
+       "rule_id": "screening.status",
+       "screening_status": "CONFIRMED"
+      },
+      {
+       "kind": "evidence_claim",
+       "text": "The identity document records the name Omari Qaderin and the date of birth 1974-12-12, which match the name and date of birth given on the application form.",
+       "evidence_ids": [
+        "doc:G-00003-D1",
+        "application:G-00003"
+       ]
+      },
+      {
+       "kind": "evidence_claim",
+       "text": "The proof of address shows 109 Elm Terrace, Pyreth 89355, Kestovia, the same address stated on the application form.",
+       "evidence_ids": [
+        "doc:G-00003-D2",
+        "application:G-00003"
+       ]
+      },
+      {
+       "kind": "evidence_claim",
+       "text": "Sanctions list entry SL-543620 lists Omari Amina Qaderin, born 1974-12-12, country Kestovia; the applicant's stated date of birth and country of residence are the same, and the stated name Omari Qaderin matches the listed name apart from the middle name Amina.",
+       "evidence_ids": [
+        "sanctions:SL-543620",
+        "application:G-00003"
+       ]
+      },
+      {
+       "kind": "evidence_claim",
+       "text": "The identity document's date of birth 1974-12-12 is the same as the date of birth on sanctions list entry SL-543620.",
+       "evidence_ids": [
+        "doc:G-00003-D1",
+        "sanctions:SL-543620"
+       ]
+      }
+     ],
+     "decided_by": "agentz-kyc-pipeline@0.1.0-prototype",
+     "decided_at": "2026-12-19T06:35:00.014371+00:00",
+     "policy_version": "policy-d84c9be2440b",
+     "reviewer": null,
+     "deciding_factor": "Declined by rule: sanctions screening returned a confirmed match (name, date of birth and country).",
+     "next_step": "Reviewer: confirm the decline and file the sanctions report; no account may be opened."
+    },
+    "outcome": "DECLINE",
+    "rule_id": "escalation.confirmed_sanctions",
+    "rubric_tier": null,
+    "suggested_tier": "HIGH",
+    "tier_override": true,
+    "recommended_outcome": "DECLINE",
+    "outcome_suggestion_ignored": false,
+    "dropped_reasons": [],
+    "review_triggers": [],
+    "triage_note": null
+   },
+   "notes": [
+    "model suggested tier HIGH; rubric tier kept"
+   ]
+  },
+  {
+   "step": "COMPLIANCE_GUARDRAIL",
+   "actor": "CODE",
+   "status": "OK",
+   "started_at": "2026-12-19T06:35:00.014696Z",
+   "ended_at": "2026-12-19T06:35:00.014895Z",
+   "tool_calls": [],
+   "usage": null,
+   "output": {
+    "checks": {
+     "confirmed_must_decline": true,
+     "no_approve_unscreened": true,
+     "required_steps_ran": true,
+     "decision_record_complete": true,
+     "no_unredacted_pii": true,
+     "reasons_grounded": true,
+     "rule_conclusions_valid": true
+    },
+    "failed": []
+   },
+   "notes": []
+  }
+ ],
+ "usage": {
+  "model": "mixed",
+  "vendor": "",
+  "input_tokens": 5098,
+  "output_tokens": 693,
+  "cost_usd": 0.026438391999999998,
+  "calls": 4,
+  "by_model": {
+   "claude-opus-5-5": {
+    "vendor": "Anthropic",
+    "calls": 2,
+    "input_tokens": 3422,
+    "output_tokens": 634,
+    "cost_usd": 0.026368000000000003
+   },
+   "jev-1.16.0": {
+    "vendor": "TypeSafe Jev",
+    "calls": 2,
+    "input_tokens": 1676,
+    "output_tokens": 59,
+    "cost_usd": 0.000070392
+   }
+  }
+ },
+ "latency_ms": 7415,
+ "errors": [],
+ "log_lines": [
+  "2026-12-19T06:34:52.599757+00:00 G-00003 case started",
+  "2026-12-19T06:34:55.419165+00:00 G-00003 intake done; cross-check mismatches=none",
+  "2026-12-19T06:34:55.744923+00:00 G-00003 documents checked: 5 checks, 0 problems",
+  "2026-12-19T06:34:55.746248+00:00 G-00003 sanctions screening status=CONFIRMED hits=1",
+  "2026-12-19T06:35:00.014580+00:00 G-00003 decision DECLINE by rule escalation.confirmed_sanctions; review=False",
+  "2026-12-19T06:35:00.014904+00:00 G-00003 case finished"
+ ]
+}
+{
+ "split": "golden",
+ "cases": 1,
+ "llm": "anthropic",
+ "decision_backend": "cascade",
+ "release_valid": true,
+ "outcomes": {
+  "DECLINE": 1
+ },
+ "cost_usd": 0.0264,
+ "results": "runs/live-cases/20261219T063452Z-G-00003-anthropic/results.jsonl",
+ "audit_head": "3789550a784e0b3121abaa38ce81b286bd8aa8ce4618d9744ceb947264af090e"
+}

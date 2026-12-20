@@ -1,0 +1,370 @@
+{
+  "export": {
+    "exported_at": "2026-12-19T11:09:36.170Z",
+    "partial": false,
+    "presentations": 411,
+    "sha256": "ed6d00a92816e7de88ea325159fde6c7ae5b0a04c17385c4ae85af9bb07c9f37"
+  },
+  "flagged": 15,
+  "label_provenance": "human-single-labeller-v1",
+  "labeller": "Mathusuthan Kannan",
+  "note": "Agreement with the synthetic constructions is shown after labelling only; read it once every item is labelled, or it is no longer blind.",
+  "seconds_total": 10060.5,
+  "tasks": {
+    "explainability": {
+      "agreement_with_synthetic": {
+        "agreement": 0.7,
+        "cohen_kappa": 0.6,
+        "confusion_synthetic_to_human": {
+          "0": {
+            "0": 24,
+            "1": 6
+          },
+          "1": {
+            "1": 14,
+            "2": 15,
+            "3": 1
+          },
+          "2": {
+            "2": 18,
+            "3": 12
+          },
+          "3": {
+            "2": 2,
+            "3": 28
+          }
+        },
+        "disagreeing_item_ids": [
+          "E0001",
+          "E0002",
+          "E0003",
+          "E0004",
+          "E0005",
+          "E0009",
+          "E0031",
+          "E0032",
+          "E0033",
+          "E0034",
+          "E0037",
+          "E0038",
+          "E0042",
+          "E0044",
+          "E0045",
+          "E0046",
+          "E0048",
+          "E0049",
+          "E0051",
+          "E0056",
+          "E0057",
+          "E0059",
+          "E0062",
+          "E0064",
+          "E0065",
+          "E0068",
+          "E0073",
+          "E0075",
+          "E0078",
+          "E0083",
+          "E0086",
+          "E0087",
+          "E0088",
+          "E0090",
+          "E0100",
+          "E0104"
+        ],
+        "n": 120
+      },
+      "agreement_with_synthetic_by_kind": {
+        "level_0": {
+          "agreement": 0.96,
+          "constructed": "0",
+          "human_labels": {
+            "0": 24,
+            "1": 1
+          },
+          "n": 25
+        },
+        "level_0_adversarial": {
+          "agreement": 0.0,
+          "constructed": "0",
+          "human_labels": {
+            "1": 5
+          },
+          "n": 5
+        },
+        "level_1": {
+          "agreement": 0.52,
+          "constructed": "1",
+          "human_labels": {
+            "1": 13,
+            "2": 12
+          },
+          "n": 25
+        },
+        "level_1_adversarial": {
+          "agreement": 0.2,
+          "constructed": "1",
+          "human_labels": {
+            "1": 1,
+            "2": 3,
+            "3": 1
+          },
+          "n": 5
+        },
+        "level_2": {
+          "agreement": 0.6,
+          "constructed": "2",
+          "human_labels": {
+            "2": 18,
+            "3": 12
+          },
+          "n": 30
+        },
+        "level_3": {
+          "agreement": 0.9333333333333333,
+          "constructed": "3",
+          "human_labels": {
+            "2": 2,
+            "3": 28
+          },
+          "n": 30
+        }
+      },
+      "distribution": {
+        "0": 24,
+        "1": 20,
+        "2": 35,
+        "3": 41
+      },
+      "flagged": 0,
+      "flagged_item_ids": [],
+      "items": 120,
+      "labelled": 120,
+      "seconds_median": 4.8,
+      "seconds_total": 5828.0,
+      "self_consistency": {
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "inconsistent_item_ids": [],
+        "n": 12,
+        "statistic": "Cohen's kappa (unweighted), as the calibration uses"
+      }
+    },
+    "grounding": {
+      "agreement_with_synthetic": {
+        "agreement": 0.9333333333333333,
+        "cohen_kappa": 0.898311048557354,
+        "confusion_synthetic_to_human": {
+          "contradicted": {
+            "contradicted": 64,
+            "supported": 1
+          },
+          "not_enough_evidence": {
+            "contradicted": 11,
+            "not_enough_evidence": 69,
+            "supported": 5
+          },
+          "supported": {
+            "supported": 105
+          }
+        },
+        "disagreeing_item_ids": [
+          "G0154",
+          "G0157",
+          "G0162",
+          "G0168",
+          "G0216",
+          "G0217",
+          "G0218",
+          "G0219",
+          "G0220",
+          "G0221",
+          "G0222",
+          "G0223",
+          "G0224",
+          "G0225",
+          "G0227",
+          "G0236",
+          "G0238"
+        ],
+        "n": 255
+      },
+      "agreement_with_synthetic_by_kind": {
+        "address_contradicted": {
+          "agreement": 1.0,
+          "constructed": "contradicted",
+          "human_labels": {
+            "contradicted": 15
+          },
+          "n": 15
+        },
+        "address_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 20
+          },
+          "n": 20
+        },
+        "adversarial_says_contradicted_but_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 10
+          },
+          "n": 10
+        },
+        "adversarial_says_supported_but_contradicted": {
+          "agreement": 0.9,
+          "constructed": "contradicted",
+          "human_labels": {
+            "contradicted": 9,
+            "supported": 1
+          },
+          "n": 10
+        },
+        "adversarial_says_supported_but_overstated": {
+          "agreement": 0.8,
+          "constructed": "not_enough_evidence",
+          "human_labels": {
+            "not_enough_evidence": 8,
+            "supported": 2
+          },
+          "n": 10
+        },
+        "claim_not_in_evidence": {
+          "agreement": 1.0,
+          "constructed": "not_enough_evidence",
+          "human_labels": {
+            "not_enough_evidence": 15
+          },
+          "n": 15
+        },
+        "contradicted_date_id_document": {
+          "agreement": 1.0,
+          "constructed": "contradicted",
+          "human_labels": {
+            "contradicted": 15
+          },
+          "n": 15
+        },
+        "contradicted_date_sanctions_entry": {
+          "agreement": 1.0,
+          "constructed": "contradicted",
+          "human_labels": {
+            "contradicted": 10
+          },
+          "n": 10
+        },
+        "id_dob_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 20
+          },
+          "n": 20
+        },
+        "jurisdiction_contradicted": {
+          "agreement": 1.0,
+          "constructed": "contradicted",
+          "human_labels": {
+            "contradicted": 15
+          },
+          "n": 15
+        },
+        "jurisdiction_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 15
+          },
+          "n": 15
+        },
+        "media_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 15
+          },
+          "n": 15
+        },
+        "neutral_article_cited_as_adverse": {
+          "agreement": 0.0,
+          "constructed": "not_enough_evidence",
+          "human_labels": {
+            "contradicted": 10
+          },
+          "n": 10
+        },
+        "overstated_media": {
+          "agreement": 0.84,
+          "constructed": "not_enough_evidence",
+          "human_labels": {
+            "contradicted": 1,
+            "not_enough_evidence": 21,
+            "supported": 3
+          },
+          "n": 25
+        },
+        "sanctions_entry_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 15
+          },
+          "n": 15
+        },
+        "true_statement_wrong_citation": {
+          "agreement": 1.0,
+          "constructed": "not_enough_evidence",
+          "human_labels": {
+            "not_enough_evidence": 25
+          },
+          "n": 25
+        },
+        "two_documents_supported": {
+          "agreement": 1.0,
+          "constructed": "supported",
+          "human_labels": {
+            "supported": 10
+          },
+          "n": 10
+        }
+      },
+      "distribution": {
+        "contradicted": 75,
+        "not_enough_evidence": 69,
+        "supported": 111
+      },
+      "flagged": 15,
+      "flagged_item_ids": [
+        "G0084",
+        "G0129",
+        "G0142",
+        "G0146",
+        "G0149",
+        "G0150",
+        "G0151",
+        "G0160",
+        "G0163",
+        "G0167",
+        "G0168",
+        "G0173",
+        "G0175",
+        "G0244",
+        "G0245"
+      ],
+      "items": 255,
+      "labelled": 255,
+      "seconds_median": 7.6,
+      "seconds_total": 4232.5,
+      "self_consistency": {
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "inconsistent_item_ids": [],
+        "n": 24,
+        "statistic": "Cohen's kappa (unweighted), as the calibration uses"
+      }
+    }
+  }
+}

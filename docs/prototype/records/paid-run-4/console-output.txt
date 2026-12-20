@@ -1,0 +1,56 @@
+PAID RUN PLAN
+  mode: batch (Message Batches API, half the standard price)
+  models: agent=claude-opus-5-5, agent decision backend=jev, judge=claude (claude-opus-5-5)
+  cases: 832; judge items: 600; calibration items: 375; live latency sample: 60 cases
+  estimated cost: $7.51 (UPPER BOUND: every Jev answer also sent to Claude)
+  expected cost: $7.50 (MEASURED escalation rates; information only, the cap is checked on the upper bound)
+  reuse from runs/golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2: 5346 request(s) reused, 979 new; the costs above price new requests only (without reuse the estimate would be $24.40)
+    agent classifiers (jev)            TypeSafe Jev jev-1.16.0: 0 new calls, $0.0000; 2158 reused, not paid (~$0.1072 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (not billed (Jev bills input only))
+    agent:ADVERSE_MEDIA                Anthropic claude-opus-5-5: 0 new calls, $0.0000; 1526 reused, not paid (~$6.4826 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2)
+    agent:DECISION                     Anthropic claude-opus-5-5: 2 new calls, $0.0156; 830 reused, not paid (~$6.2397 if asked again)
+      in  ~5,768 tokens (estimated: request characters / 1.9)
+      out ~408 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2)
+    agent:INTAKE                       Anthropic claude-opus-5-5: 0 new calls, $0.0000; 832 reused, not paid (~$4.0589 if asked again)
+      in  ~0 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2)
+    agent:classifier media_relevance   Anthropic claude-opus-5-5: 2 new calls, $0.0101; 0 reused, not paid (~$0.0000 if asked again)
+      in  ~3,010 tokens (estimated: request characters / 1.9)
+      out ~408 tokens (MEASURED: 204/call over 3192 calls, run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2)
+      expected $0.0001 (MEASURED: 2 Claude / 206 Jev media_relevance calls = 1.0% escalated, run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2)
+    calibration (claude)               Anthropic claude-opus-5-5: 375 new calls, $1.6683; 0 reused, not paid (~$0.0000 if asked again)
+      in  ~618,361 tokens (estimated: request characters / 1.9)
+      out ~43,162 tokens (MEASURED: 115/call over 375 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    judge (claude)                     Anthropic claude-opus-5-5: 600 new calls, $3.3742; 0 reused, not paid (~$0.0000 if asked again)
+      in  ~1,412,994 tokens (estimated: request characters / 1.9)
+      out ~54,822 tokens (MEASURED: 91/call over 599 calls, run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2)
+    live latency sample (60 cases)     Anthropic claude-opus-5-5: 0 new calls, $2.4395; 0 reused, not paid (~$0.0000 if asked again)
+      in  ~0 tokens (per-case mean of the agent estimate)
+      out ~0 tokens (per-case mean of the agent estimate)
+      expected $2.4381 (per-case mean of the expected agent estimate)
+  how it was estimated:
+    - Input tokens: characters of each exact request JSON / 1.9 (no tokenizer offline). Requests are rendered by running the real pipeline, judge and calibration offline with stand-in answers (stub model, stub classifiers).
+    - Calls per case come from that offline run: the stand-in model makes one media search; a real model may make up to pipeline.media_max_tool_calls, so tool-loop turns may be higher.
+    - Output tokens per call: MEASURED is the mean a paid run recorded for that component and model in runs/usage-profile.json (calibration uses the judge's when it has none of its own); ASSUMED is pipeline.llm.assumed_output_tokens_per_call = 400.
+    - Prices: $4 in / $20 out per million tokens (pipeline.llm), times 0.5 for the Message Batches API.
+    - Jev: $0.042 per million input tokens; a cascade is counted as if every answer also went to Claude (upper bound). The estimate and the cap check use that upper bound.
+    - EXPECTED (agent cascade): each Claude classifier component scaled by the escalation rate MEASURED in run golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2 (Claude classifier calls / Jev calls, per purpose, from its batch store; a Jev answer's purpose is read from its question ids). Shown for information only; it is not the cap check.
+    - Re-asks: a Claude classifier or judge reply that is rejected (invalid content or truncated) is asked once more (at most 1 re-ask per item). The stand-in answers are never rejected, so re-asks are not in the estimate; the cap is checked again, on real spend, before the round that sends them.
+    - Reuse (--reuse-from runs/golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2): the agent is run offline on the stored answers of that run wherever a request has the same request id and the same JSON (Jev answers: the same cache key; the cascade rule then decides which questions go to Claude, as in the run). A case's first request without a stored answer is new, and so is every later request of that case (its answers are unknown offline; an upper bound). Reused requests are not priced; judge requests are all counted new here, though the run reuses any that match. The cap is checked on the new requests only.
+  cap: $20.00 (budgets.per_run_max_cost_usd, env AGENTZ_MAX_RUN_COST_USD): within the cap
+batch run golden-pipeline-claude-batch-all-judge-fix: rerun the same command to resume it
+ANTHROPIC_API_KEY is set and takes precedence over the SDK's profile / federation auto-discovery; unset ANTHROPIC_API_KEY to use the auto-discovered credential.
+[batch] calibration of claude: round 1, submitted 375 request(s) as msgbatch_01E717GPNLLx6potyLi5V6kG (estimate $2.7367)
+[batch] calibration of claude: every request answered (spent $1.2098 at batch prices)
+[batch] agent: round 4, submitted 2 request(s) as msgbatch_01FTA6xGgzyDLCv4C2Aiim3X (estimate $0.0098)
+[batch] agent: every request answered (spent $1.2157 at batch prices)
+live latency sample: 60 case(s), $2.3128
+[batch] judge: round 7, submitted 600 request(s) as msgbatch_01NhTkNdTnGLBdCZoi7S21Yp (estimate $3.9691)
+[batch] judge: every request answered (spent $3.5969 at batch prices)
+Reused stored answers from runs/golden-pipeline-claude-batch-all-5fceecaf-1fd5aab2 (requests identical byte for byte; not paid again): 3190 model answer(s) in this run's store; imported by this invocation: model {'agent': 3190}, cached decisions {'agent-jev': 2158}.
+PASS (not release-valid): scorecard at runs/golden-pipeline-claude-batch-all-judge-fix/scorecard.md
+  - The judge is not calibrated on human labels; real human labels are required before a judge may gate a release.
+exit=2

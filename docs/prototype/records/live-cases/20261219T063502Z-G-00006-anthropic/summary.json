@@ -1,0 +1,13 @@
+{
+ "split": "golden",
+ "cases": 1,
+ "llm": "anthropic",
+ "decision_backend": "cascade",
+ "release_valid": true,
+ "outcomes": {
+  "ESCALATE": 1
+ },
+ "cost_usd": 0.047,
+ "results": "runs/live-cases/20261219T063502Z-G-00006-anthropic/results.jsonl",
+ "audit_head": "edde531704c34b1f36bf53f87296adbfc5f1bd74fd83e145b548f54efb06c753"
+}

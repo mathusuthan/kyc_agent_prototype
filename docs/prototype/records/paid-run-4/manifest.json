@@ -1,0 +1,49 @@
+{
+  "run_id": "golden-pipeline-claude-batch-all-judge-fix",
+  "split": "golden",
+  "started_at": "2026-12-19T05:49:08.490337+00:00",
+  "agent_label": "pipeline",
+  "model_ids": {
+    "agent": "claude-opus-5-5",
+    "decision_backend": "jev",
+    "decision": "jev-1.16.0",
+    "decision_fallback": "claude-opus-5-5"
+  },
+  "release_valid": true,
+  "dataset_manifest_sha256": "1fd5aab228aafba5258493e8a09373e84c58e307b28675e0c9cb36ffbfb7e128",
+  "dataset_manifest_verified": true,
+  "dataset_manifest_error": null,
+  "config_sha256": "5fceecaf2d85525e87cbbea6a56ddddfe9cd3a0493e7462a0757c15af7088f59",
+  "git_commit": "48a6b69fb3b8c5692dd391c5b0a5a84d331bc26f",
+  "cases_total": 832,
+  "cases_run": 832,
+  "partial": false,
+  "limit": null,
+  "crashed": 0,
+  "aggregate_only": false,
+  "usage": {
+    "model": "mixed",
+    "vendor": "",
+    "input_tokens": 6387426,
+    "output_tokens": 714822,
+    "cost_usd": 15.823024346000006,
+    "calls": 5350,
+    "by_model": {
+      "claude-opus-5-5": {
+        "vendor": "Anthropic",
+        "calls": 3192,
+        "input_tokens": 4621513,
+        "output_tokens": 650583,
+        "cost_usd": 15.748856000000012
+      },
+      "jev-1.16.0": {
+        "vendor": "TypeSafe Jev",
+        "calls": 2158,
+        "input_tokens": 1765913,
+        "output_tokens": 64239,
+        "cost_usd": 0.074168346
+      }
+    }
+  },
+  "mode": "batch"
+}

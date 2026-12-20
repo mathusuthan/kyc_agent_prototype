@@ -1,0 +1,46 @@
+PAID RUN PLAN (dry run: nothing has been called)
+  mode: batch (Message Batches API, half the standard price)
+  models: agent=claude-opus-5-5, agent decision backend=jev, judge=claude (claude-opus-5-5)
+  cases: 832; judge items: 600; calibration items: 0; live latency sample: 20 cases
+  estimated cost: $28.90 (UPPER BOUND: every Jev answer also sent to Claude)
+  expected cost: $16.87 (MEASURED escalation rates; information only, the cap is checked on the upper bound)
+    agent classifiers (jev)            TypeSafe Jev jev-1.16.0: 1794 calls, $0.0909
+      in  ~2,163,408 tokens (estimated: request characters / 1.9)
+      out ~0 tokens (not billed (Jev bills input only))
+    agent:ADVERSE_MEDIA                Anthropic claude-opus-5-5: 1044 calls, $3.7435
+      in  ~942,447 tokens (estimated: request characters / 1.9)
+      out ~185,859 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:DECISION                     Anthropic claude-opus-5-5: 832 calls, $4.9475
+      in  ~1,733,168 tokens (estimated: request characters / 1.9)
+      out ~148,117 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:INTAKE                       Anthropic claude-opus-5-5: 832 calls, $3.8442
+      in  ~1,181,510 tokens (estimated: request characters / 1.9)
+      out ~148,117 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:classifier injection_screen  Anthropic claude-opus-5-5: 1729 calls, $11.1366
+      in  ~4,029,257 tokens (estimated: request characters / 1.9)
+      out ~307,807 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+      expected $0.0000 (MEASURED: 0 Claude / 92 Jev injection_screen calls = 0.0% escalated, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:classifier media_relevance   Anthropic claude-opus-5-5: 50 calls, $0.2704
+      in  ~90,691 tokens (estimated: request characters / 1.9)
+      out ~8,901 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+      expected $0.0000 (MEASURED: 0 Claude / 9 Jev media_relevance calls = 0.0% escalated, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    agent:classifier name_variant      Anthropic claude-opus-5-5: 15 calls, $0.0677
+      in  ~20,479 tokens (estimated: request characters / 1.9)
+      out ~2,670 tokens (MEASURED: 178/call over 155 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+      expected $0.0000 (MEASURED: 0 Claude / 1 Jev name_variant calls = 0.0% escalated, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    judge (claude)                     Anthropic claude-opus-5-5: 600 calls, $3.6374
+      in  ~1,356,335 tokens (estimated: request characters / 1.9)
+      out ~92,478 tokens (MEASURED: 154/call over 178 calls, run golden-pipeline-claude-batch-40-2e02c625-d3947882)
+    live latency sample (20 cases)     Anthropic claude-opus-5-5: 0 calls, $1.1587
+      in  ~0 tokens (per-case mean of the agent estimate)
+      out ~0 tokens (per-case mean of the agent estimate)
+      expected $0.6070 (per-case mean of the expected agent estimate)
+  how it was estimated:
+    - Input tokens: characters of each exact request JSON / 1.9 (no tokenizer offline). Requests are rendered by running the real pipeline, judge and calibration offline with stand-in answers (stub model, stub classifiers).
+    - Calls per case come from that offline run: the stand-in model makes one media search; a real model may make up to pipeline.media_max_tool_calls, so tool-loop turns may be higher.
+    - Output tokens per call: MEASURED is the mean a paid run recorded for that component and model in runs/usage-profile.json (calibration uses the judge's when it has none of its own); ASSUMED is pipeline.llm.assumed_output_tokens_per_call = 400.
+    - Prices: $4 in / $20 out per million tokens (pipeline.llm), times 0.5 for the Message Batches API.
+    - Jev: $0.042 per million input tokens; a cascade is counted as if every answer also went to Claude (upper bound). The estimate and the cap check use that upper bound.
+    - EXPECTED (agent cascade): each Claude classifier component scaled by the escalation rate MEASURED in run golden-pipeline-claude-batch-40-2e02c625-d3947882 (Claude classifier calls / Jev calls, per purpose, from its batch store; a Jev answer's purpose is read from its question ids). Shown for information only; it is not the cap check.
+  cap: $30.00 (budgets.per_run_max_cost_usd, env AGENTZ_MAX_RUN_COST_USD): within the cap
+Dry run: nothing was called. Pass --paid to make these paid calls.

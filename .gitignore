@@ -1,0 +1,18 @@
+resources/
+.env
+*.pdf
+__pycache__/
+.venv/
+scratch_pad.md
+
+# prototype
+.env
+.env.*
+!.env.example
+runs/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+.DS_Store
+labelling/

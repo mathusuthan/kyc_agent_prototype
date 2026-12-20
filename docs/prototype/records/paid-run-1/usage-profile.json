@@ -1,0 +1,17 @@
+{
+ "components": {
+  "agent": {
+   "calls": 257,
+   "input_tokens": 276166,
+   "output_tokens": 30603,
+   "run_id": "golden-pipeline-claude-batch-40-2e02c625-d3947882"
+  },
+  "judge": {
+   "calls": 173,
+   "input_tokens": 268352,
+   "output_tokens": 26957,
+   "run_id": "golden-pipeline-claude-batch-40-2e02c625-d3947882"
+  }
+ },
+ "updated_at": "2026-12-19T02:45:07.960005+00:00"
+}

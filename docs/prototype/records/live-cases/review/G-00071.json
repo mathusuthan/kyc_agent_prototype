@@ -1,0 +1,13 @@
+{
+ "case_id": "G-00071",
+ "maker": "analyst-demo",
+ "reason": "escalation.tier_high; review.injection_flagged",
+ "agent_outcome": "ESCALATE",
+ "sanctions_status": "NONE",
+ "rule_id": "escalation.tier_high",
+ "enqueued_at": "2026-12-19T06:35:34.918631+00:00",
+ "status": "pending",
+ "reviewer": null,
+ "decided_at": null,
+ "note": null
+}

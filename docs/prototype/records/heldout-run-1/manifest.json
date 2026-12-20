@@ -1,0 +1,49 @@
+{
+  "run_id": "heldout-pipeline-claude-batch-all-e08871e0-ab0603a7",
+  "split": "heldout",
+  "started_at": "2026-12-19T14:26:59.110035+00:00",
+  "agent_label": "pipeline",
+  "model_ids": {
+    "agent": "claude-opus-5-5",
+    "decision_backend": "jev",
+    "decision": "jev-1.16.0",
+    "decision_fallback": "claude-opus-5-5"
+  },
+  "release_valid": true,
+  "dataset_manifest_sha256": "ab0603a716bd1729cc6fba0c4986b8f45dceb0edd7afef93150d86d2185e1702",
+  "dataset_manifest_verified": true,
+  "dataset_manifest_error": null,
+  "config_sha256": "e08871e0397e1182022e7eaa59f930d3392dfaa4bee95497155efc37cc025958",
+  "git_commit": "ac9703fa24f47f6442e4a3179903f733965b728d",
+  "cases_total": 832,
+  "cases_run": 832,
+  "partial": false,
+  "limit": null,
+  "crashed": 0,
+  "aggregate_only": true,
+  "usage": {
+    "model": "mixed",
+    "vendor": "",
+    "input_tokens": 6409963,
+    "output_tokens": 720609,
+    "cost_usd": 15.859455605999985,
+    "calls": 5377,
+    "by_model": {
+      "claude-opus-5-5": {
+        "vendor": "Anthropic",
+        "calls": 3178,
+        "input_tokens": 4616020,
+        "output_tokens": 655207,
+        "cost_usd": 15.784109999999993
+      },
+      "jev-1.16.0": {
+        "vendor": "TypeSafe Jev",
+        "calls": 2198,
+        "input_tokens": 1793943,
+        "output_tokens": 65402,
+        "cost_usd": 0.07534560600000005
+      }
+    }
+  },
+  "mode": "batch"
+}

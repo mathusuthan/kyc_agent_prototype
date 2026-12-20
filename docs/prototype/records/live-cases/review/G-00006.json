@@ -1,0 +1,13 @@
+{
+ "case_id": "G-00006",
+ "maker": "analyst-demo",
+ "reason": "escalation.possible_sanctions",
+ "agent_outcome": "ESCALATE",
+ "sanctions_status": "POSSIBLE",
+ "rule_id": "escalation.possible_sanctions",
+ "enqueued_at": "2026-12-19T06:35:17.858816+00:00",
+ "status": "returned",
+ "reviewer": "reviewer-demo",
+ "decided_at": "2026-12-19T06:36:12.233010+00:00",
+ "note": "demo of the maker-checker flow on synthetic data; not a real review"
+}

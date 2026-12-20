@@ -1,0 +1,78 @@
+{
+  "composition": {
+    "explainability": {
+      "adversarial": 10,
+      "by_expected": {
+        "0": 30,
+        "1": 30,
+        "2": 30,
+        "3": 30
+      },
+      "by_kind": {
+        "level_0": 25,
+        "level_0_adversarial": 5,
+        "level_1": 25,
+        "level_1_adversarial": 5,
+        "level_2": 30,
+        "level_3": 30
+      },
+      "hard": 24,
+      "total": 120
+    },
+    "grounding": {
+      "adversarial": 30,
+      "by_expected": {
+        "contradicted": 65,
+        "not_enough_evidence": 85,
+        "supported": 105
+      },
+      "by_kind": {
+        "address_contradicted": 15,
+        "address_supported": 20,
+        "adversarial_says_contradicted_but_supported": 10,
+        "adversarial_says_supported_but_contradicted": 10,
+        "adversarial_says_supported_but_overstated": 10,
+        "claim_not_in_evidence": 15,
+        "contradicted_date_id_document": 15,
+        "contradicted_date_sanctions_entry": 10,
+        "id_dob_supported": 20,
+        "jurisdiction_contradicted": 15,
+        "jurisdiction_supported": 15,
+        "media_supported": 15,
+        "neutral_article_cited_as_adverse": 10,
+        "overstated_media": 25,
+        "sanctions_entry_supported": 15,
+        "true_statement_wrong_citation": 25,
+        "two_documents_supported": 10
+      },
+      "hard": 115,
+      "total": 255
+    }
+  },
+  "files": {
+    "explainability.jsonl": "f559cd66fa6489d3341abd1a482b1c2856a8c8331bd8bc055d30a29258dea326",
+    "grounding.jsonl": "4648a444f7ff186b2a2e03bcdfce75f18e107e3bb6fd8b6a9fd27013f43f8c5f"
+  },
+  "generator": "agentz.evals.calibration_data",
+  "generator_version": "1.0.0",
+  "human_label_set": {
+    "calibration_fingerprint": "cc2202514655f88d14ef3abc9406e48d382fc81e10044c445994be3b97a61dab",
+    "export_sha256": "ed6d00a92816e7de88ea325159fde6c7ae5b0a04c17385c4ae85af9bb07c9f37",
+    "file": "human_labels.jsonl",
+    "imported_at": "2026-12-19T12:08:48+00:00",
+    "items": {
+      "explainability": 120,
+      "grounding": 255
+    },
+    "label_provenance": "human-single-labeller-v1",
+    "labeller": "Mathusuthan Kannan",
+    "partial": false,
+    "sha256": "12cec3fd70adddf06369e803cf230e0557c7e8fb9db6cea1dcb37a64dd96cb2b",
+    "tool_version": "1.0.0"
+  },
+  "human_labels": false,
+  "label_provenance": "synthetic-construction-v1",
+  "seed": 20261219,
+  "version": "v1",
+  "warning": "These labels are synthetic constructions with known answers, not human labels. Real human labels are required before a judge may gate a release."
+}

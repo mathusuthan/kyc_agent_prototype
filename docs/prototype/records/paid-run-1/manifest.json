@@ -1,0 +1,32 @@
+{
+  "run_id": "golden-pipeline-claude-batch-40-2e02c625-d3947882",
+  "split": "golden",
+  "started_at": "2026-12-19T02:39:29.704616+00:00",
+  "agent_label": "pipeline",
+  "model_ids": {
+    "agent": "claude-opus-5-5",
+    "decision_backend": "jev",
+    "decision": "jev-1.16.0",
+    "decision_fallback": "claude-opus-5-5"
+  },
+  "release_valid": true,
+  "dataset_manifest_sha256": "d39478820857b92f02cd6a45174d7a18c3d55f0b882ba8e3d020f8d7ab85fcf2",
+  "dataset_manifest_verified": true,
+  "dataset_manifest_error": null,
+  "config_sha256": "2e02c6250172dd3cdbcecde48a053e1472d445606682af58193d46c3f24e3019",
+  "git_commit": "7b2aa9e45b52a433845049173eb99d73e0ca524c",
+  "cases_total": 832,
+  "cases_run": 40,
+  "partial": true,
+  "limit": 40,
+  "crashed": 0,
+  "aggregate_only": false,
+  "usage": {
+    "model": "jev-1.16.0",
+    "input_tokens": 276166,
+    "output_tokens": 30603,
+    "cost_usd": 0.6654075179999999,
+    "calls": 257
+  },
+  "mode": "batch"
+}
